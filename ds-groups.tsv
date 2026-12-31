@@ -1,0 +1,113 @@
+S1-D1	CC141	D1	Discrete Structures
+S1-D1	CC120	D1	Application of Information & Communication Technologies
+S1-D1	CC120L	D1	Application of Information & Communication Technologies Lab
+S1-D1	NS125	D1	Applied Physics
+S1-D1	NS125L	D1-A	Applied Physics Lab
+S1-D1	NS125L	D1-B	Applied Physics Lab
+S1-D1	EN110	C4	English I
+S1-D1	MA107	C1	Calculus and Analytical Geometry (Cal-I)
+S1-D1	CC141	C1	Pakistan:Ideology and Constitution of Pakistan
+DSBridge	MA050	D1	Algebra and Trigonometry
+S2-D1	ISL112	C17	Islamic thought and perspective
+S2-D1	EN123	C18	English II (Communication & Presentation Skills)
+S2-D1	MA102	C1	Multivariable Calculus-DS supporting 1 (Calculus-II)
+S2-D1	CC111	D1	Programming Fundamentals
+S2-D1	CC111L	D1	Programming Fundamentals Lab
+S2-D1	CC121	D1	Digital Logic Design
+S2-D1	CC121L	D1	Digital Logic Design Lab
+S2-D1	SD222	C1	University Elective 1 (Foreign Language)
+S2-D2	ISL112	C17	Islamic thought and perspective
+S2-D2	EN123	C19	English II (Communication & Presentation Skills)
+S2-D2	MA102	C1	Multivariable Calculus-DS supporting 1 (Calculus-II)
+S2-D2	CC111	D2	Programming Fundamentals
+S2-D2	CC111L	D2	Programming Fundamentals Lab
+S2-D2	CC121	D2	Digital Logic Design
+S2-D2	CC121L	D2	Digital Logic Design Lab
+S2-D2	SD222	C2	University Elective 1 (Foreign Language)
+S2-D3	ISL112	C18	Islamic thought and perspective
+S2-D3	EN123	C20	English II (Communication & Presentation Skills)
+S2-D3	MA102	C2	Multivariable Calculus-DS supporting 1 (Calculus-II)
+S2-D3	CC111	D3	Programming Fundamentals
+S2-D3	CC111L	D3	Programming Fundamentals Lab
+S2-D3	CC121	D3	Digital Logic Design
+S2-D3	CC121L	D3	Digital Logic Design Lab
+S2-D3	SD222	C3	University Elective 1 (Foreign Language)
+DSBridge	MA099	D1	Pre calculus
+S3-D1	CC213	D1	Data Structures
+S3-D1	CC213L	D1	Data Structures Lab
+S3-D1	MA210	D1	Linear Algebra (DS Supporting 2)
+S3-D1	SD210	D1	Civics and Community Engagement
+S3-D1	CC222	D1	Computer Organization and Assembly Language
+S3-D1	CC222L	D1	Computer Organization and Assembly Language Lab
+S3-D1	CC281	D1	Software Engineering
+S3-D1	MA150	D1	Probability and Statistics (DS Supporting 3)
+S4-D1	CC251	D1	Computer Networks
+S4-D1	CC251L	D1	Computer Networks Lab
+S4-D1	CC230	D1	Database Systems
+S4-D1	CC230L	D1	Database Systems Lab
+S4-D1			Technical Elective 1
+S4-D1	HU201	D1	Professional Practices
+S4-D1	MG120	C5	Univ. Elective 1 (Principle of Management)
+S4-D1	DS291	D1	Introduction to Data Science
+S4-D1	DS291L	D1	Introduction to Data Science Lab
+S4-D2	CC251	D2	Computer Networks
+S4-D2	CC251L	D2	Computer Networks Lab
+S4-D2	CC230	D2	Database Systems
+S4-D2	CC230L	D2	Database Systems Lab
+S4-D2			Technical Elective 1
+S4-D2	HU201	D2	Professional Practices
+S4-D2	MG120	C6	Univ. Elective 1 (Principle of Management)
+S4-D2	DS291	D2	Introduction to Data Science
+S4-D2	DS291L	D2	Introduction to Data Science Lab
+S4-D3	CC251	D3	Computer Networks
+S4-D3	CC251L	D3	Computer Networks Lab
+S4-D3	CC230	D3	Database Systems
+S4-D3	CC230L	D3	Database Systems Lab
+S4-D3			Technical Elective 1
+S4-D3	HU201	D3	Professional Practices
+S4-D3	MG120	C5	Univ. Elective 1 (Principle of Management)
+S4-D3	DS291	D3	Introduction to Data Science
+S4-D3	DS291L	D3	Introduction to Data Science Lab
+S5-D1	CC323	D1	Operating Systems
+S5-D1	CC323L	D1	Operating Systems Lab
+S5-D1			Technical Elective 2
+S5-D1	SD100	D1	English Immersion
+S5-D1	MG224	C12	Innovation and entrepreneurship
+S5-D1	DS393	D1	Data Mining
+S5-D1	DS393L	D1	Data Mining Lab
+S5-D1	CC342	D1	Analysis of Algorithms
+S5-D1	CC371	D1	Artificial Intelligence
+S6-D1	CC361	D1	Information Security
+S6-D1		D1	Technical Elective 3
+S6-D1	DS392	D1	Advanced Statistics
+S6-D1	SD101	D1	21st Century
+S6-D1			Technical Elective 4
+S6-D1	EN220	C20	Technical & Business Writing
+S6-D1	DS395	D1	Data Warehousing & Business Intelligence
+S6-D2	CC361	D2	Information Security
+S6-D2			Technical Elective 3
+S6-D2	DS392	D2	Advanced Statistics
+S6-D2	SD101	D2	21st Century
+S6-D2			Technical Elective 4
+S6-D2	EN220		Technical & Business Writing
+S6-D2	DS395	D2	Data Warehousing & Business Intelligence
+S7-D1	CC4181	D1	Final Year Project - I
+S7-D1	DS319	D1	Data Visualization
+S7-D1	PSY110	C3	University Elective-3 (Psychology of Mind and Behaviour)
+S7-D1	CS4134	D1	Big Data Analytics
+S7-D1	CS3044	D1	Analysis of Algorithms
+S7-D1	SD100	D3	English Immersion
+S8-D1		D1	Final Year Project - II
+S8-D1	SD221	C19	University Elective-4 (Life and Learning)
+S8-D1	CS4172	D1	Parallel and Distributed Computing
+S8-D1	CC3121	D1	Information Security
+S8-D1	SD101	D1	21st Century
+DSElective		D1	Software Construction(4th sem)
+DSElective		D1	Web Technologies(4th sem)
+DSElective		D2	Web Technologies (4th sem)
+DSElective		D1	Mobile Applications (4th sem)
+DSElective		D1	Introduction to Robotics (4th sem)
+DSElective		D1	IoT(5th Sem)
+DSElective		D1	Software Validation and Verification(6th Sem)
+DSElective		D1	Generative AI (6th Sem)
+DSElective		D2	Generative AI (6th Sem)

@@ -1,0 +1,31 @@
+﻿Day,Time,Room,Section,Course,Instructor
+Monday,08:00,A-302,A9,Artificial Intelligence,Sara
+Monday,08:00,B-104,A8,Creative Writing,Maha
+Monday,08:00,C-201,A7,Entrepreneurship,Bilal
+Monday,09:30,A-302,A9,Entrepreneurship,Bilal
+Monday,09:30,B-104,A8,Artificial Intelligence,Sara
+Monday,09:30,C-201,A7,Operating Systems,Hamza
+Monday,11:00,C-201,A7,Big Data,Ali
+Tuesday,08:00,A-302,A9,Artificial Intelligence,Sara
+Tuesday,08:00,C-201,A7,Entrepreneurship,Bilal
+Tuesday,09:30,A-302,A9,Entrepreneurship,Bilal
+Tuesday,09:30,B-104,A8,Artificial Intelligence,Sara
+Tuesday,09:30,C-201,A7,Operating Systems,Hamza
+Tuesday,11:00,B-104,A8,Big Data,Ali
+Wednesday,08:00,C-201,A7,Creative Writing,Maha
+Wednesday,09:30,A-302,A9,Operating Systems,Hamza
+Wednesday,09:30,C-201,A7,Artificial Intelligence,Sara
+Wednesday,11:00,A-302,A9,Big Data,Ali
+Wednesday,11:00,B-104,A8,Operating Systems,Hamza
+Wednesday,13:00,B-104,A8,Big Data,Ali
+Thursday,08:00,A-302,A9,Creative Writing,Maha
+Thursday,09:30,A-302,A9,Operating Systems,Hamza
+Thursday,09:30,B-104,A8,Entrepreneurship,Bilal
+Thursday,11:00,B-104,A8,Operating Systems,Hamza
+Thursday,11:00,C-201,A7,Big Data,Ali
+Thursday,13:00,C-201,A7,Creative Writing,Maha
+Friday,08:00,B-104,A8,Creative Writing,Maha
+Friday,08:00,C-201,A7,Artificial Intelligence,Sara
+Friday,09:30,B-104,A8,Entrepreneurship,Bilal
+Friday,11:00,A-302,A9,Big Data,Ali
+Friday,13:00,A-302,A9,Creative Writing,Maha

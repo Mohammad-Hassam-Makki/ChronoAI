@@ -1,0 +1,671 @@
+Group,Day,Course,Room,Instructor,Minutes,Original,Greedy,Optimized
+S1-A1,Tue,Discrete Structures,SST1-304B,T1,75,11:00,11:00,11:00
+S1-A1,Fri,Discrete Structures,SST1-304B,T1,75,11:00,11:00,11:00
+S1-A1,Thu,Application of Information & Communication Technologies,SST1-304B,T2,75,08:00,08:00,14:00
+S1-A1,Sat,Application of Information & Communication Technologies,SST1-304B,T2,75,09:30,09:30,09:30
+S1-A1,Thu,Application of Information & Communication Technologies Lab,SST1-602,T3,150,11:00,11:00,11:00
+S1-A1,Wed,Applied Physics,SST2-505,,75,09:30,09:30,09:30
+S1-A1,Sat,Applied Physics,SST2-605,,75,12:30,12:30,12:30
+S1-A1,Fri,Applied Physics Lab,STD-609,,150,14:00,14:00,14:00
+S1-A1,Fri,Applied Physics Lab,STD-609,,150,14:00,14:00,14:00
+S1-A1,Wed,Calculus and Analytical Geometry (Calculus-I),,,75,11:00,11:00,11:00
+S1-A1,Sat,Calculus and Analytical Geometry (Calculus-I),,,75,11:00,11:00,11:00
+S1-A1,Wed,English I,,,75,08:00,08:00,08:00
+S1-A1,Sat,English I,,,75,08:00,08:00,08:00
+S1-A1,Tue,"Pakistan: Ideology and Constitution, and society",,,75,09:30,09:30,09:30
+S1-A1,Fri,"Pakistan: Ideology and Constitution, and society",,,75,09:30,09:30,09:30
+S1-A2,Tue,Discrete Structures,SST1-304B,T4,75,12:30,12:30,12:30
+S1-A2,Fri,Discrete Structures,SST1-306A,T4,75,11:00,11:00,11:00
+S1-A2,Wed,Application of Information & Communication Technologies,SST1-304B,T2,75,12:30,12:30,12:30
+S1-A2,Fri,Application of Information & Communication Technologies,SST1-304B,T2,75,14:00,14:00,14:00
+S1-A2,Thu,Application of Information & Communication Technologies Lab,SST1-602,T5,150,08:00,08:00,08:00
+S1-A2,Wed,Applied Physics,SST2-505,,75,14:00,14:00,14:00
+S1-A2,Sat,Applied Physics,SST2-505,,75,12:30,12:30,12:30
+S1-A2,Thu,Applied Physics Lab,STD-609,,150,11:00,11:00,11:00
+S1-A2,Thu,Applied Physics Lab,STD-609,,150,11:00,11:00,11:00
+S1-A2,Wed,Calculus and Analytical Geometry (Calculus-I),,,75,11:00,11:00,11:00
+S1-A2,Sat,Calculus and Analytical Geometry (Calculus-I),,,75,11:00,11:00,11:00
+S1-A2,Wed,English I,,,75,09:30,09:30,09:30
+S1-A2,Sat,English I,,,75,09:30,09:30,09:30
+S1-A2,Tue,"Pakistan: Ideology and Constitution, and society",,,75,09:30,09:30,09:30
+S1-A2,Fri,"Pakistan: Ideology and Constitution, and society",,,75,09:30,09:30,09:30
+S1-A3,Mon,Discrete Structures,SST2-505,T4,75,14:00,14:00,14:00
+S1-A3,Thu,Discrete Structures,SST2-505,T4,75,14:00,14:00,14:00
+S1-A3,Tue,Application of Information & Communication Technologies,SST1-304B,,75,09:30,09:30,09:30
+S1-A3,Fri,Application of Information & Communication Technologies,SST1-304B,,75,09:30,09:30,09:30
+S1-A3,Wed,Application of Information & Communication Technologies Lab,SST2-502,T5,150,08:00,08:00,08:00
+S1-A3,Wed,Applied Physics,SST2-605,,75,11:00,11:00,11:00
+S1-A3,Fri,Applied Physics,SST2-605,,75,11:00,11:00,11:00
+S1-A3,Tue,Applied Physics Lab,STD-609,,150,11:00,11:00,11:00
+S1-A3,Tue,Applied Physics Lab,STD-609,,150,11:00,11:00,11:00
+S1-A3,Tue,Calculus and Analytical Geometry (Calculus-I),,,75,08:00,08:00,08:00
+S1-A3,Fri,Calculus and Analytical Geometry (Calculus-I),,,75,08:00,08:00,08:00
+S1-A3,Mon,English I,,,75,15:30,15:30,15:30
+S1-A3,Thu,English I,,,75,15:30,15:30,15:30
+S1-A3,Mon,"Pakistan: Ideology and Constitution, and society",,,75,17:00,17:00,17:00
+S1-A3,Thu,"Pakistan: Ideology and Constitution, and society",,,75,17:00,17:00,17:00
+Bridge,Wed,Algebra and Trigonometry,SST2-1101,,75,14:00,14:00,14:00
+Bridge,Sat,Algebra and Trigonometry,SST2-1101,,75,14:00,14:00,14:00
+S2-A1,Wed,Islamic thought and perspective,,,75,11:00,11:00,11:00
+S2-A1,Sat,Islamic thought and perspective,,,75,11:00,11:00,11:00
+S2-A1,Tue,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-A1,Fri,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-A1,Wed,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,09:30,09:30,09:30
+S2-A1,Sat,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,09:30,09:30,09:30
+S2-A1,Tue,Programming Fundamentals,SST2-1001,T6,75,12:30,12:30,12:30
+S2-A1,Fri,Programming Fundamentals,SST2-1001,T6,75,14:00,14:00,14:00
+S2-A1,Fri,Programming Fundamentals Lab,SST2-502,T7,150,11:00,11:00,11:00
+S2-A1,Tue,Digital Logic Design,SST1-306A,T8,75,09:30,09:30,09:30
+S2-A1,Thu,Digital Logic Design,SST1-306A,T8,75,09:30,09:30,09:30
+S2-A1,Thu,Digital Logic Design Lab,SST1-402,T9,150,11:00,11:00,11:00
+S2-A1,Wed,University Elective 1 (Life and Learning),,,75,15:30,15:30,15:30
+S2-A1,Sat,University Elective 1 (Life and Learning),,,75,15:30,15:30,15:30
+S2-A2,Wed,Islamic thought and perspective,,,75,11:00,11:00,11:00
+S2-A2,Sat,Islamic thought and perspective,,,75,11:00,11:00,11:00
+S2-A2,Wed,English II (Communication & Presentation Skills),,,75,14:00,14:00,14:00
+S2-A2,Sat,English II (Communication & Presentation Skills),,,75,14:00,14:00,14:00
+S2-A2,Wed,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,09:30,09:30,09:30
+S2-A2,Sat,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,09:30,09:30,09:30
+S2-A2,Mon,Programming Fundamentals,SST2-1001,T6,75,14:00,14:00,14:00
+S2-A2,Thu,Programming Fundamentals,SST2-1001,T6,75,14:00,14:00,14:00
+S2-A2,Mon,Programming Fundamentals Lab,SST2-502,T10,150,11:00,11:00,11:00
+S2-A2,Tue,Digital Logic Design,SST1-405,T8,75,11:00,11:00,11:00
+S2-A2,Thu,Digital Logic Design,SST1-405,T8,75,11:00,08:00,12:30
+S2-A2,Tue,Digital Logic Design Lab,SST1-402,T9,150,11:00,11:00,11:00
+S2-A2,Wed,University Elective 1 (Life and Learning),,,75,15:30,15:30,15:30
+S2-A2,Sat,University Elective 1 (Life and Learning),,,75,15:30,15:30,15:30
+S2-A3,Mon,Islamic thought and perspective,,,75,17:00,17:00,17:00
+S2-A3,Thu,Islamic thought and perspective,,,75,17:00,17:00,17:00
+S2-A3,Tue,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-A3,Fri,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-A3,Mon,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A3,Thu,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A3,Tue,Programming Fundamentals,SST2-1001,T6,75,14:00,14:00,14:00
+S2-A3,Fri,Programming Fundamentals,SST2-1001,T6,75,11:00,11:00,11:00
+S2-A3,Wed,Programming Fundamentals Lab,SST2-502,T11,150,11:00,11:00,11:00
+S2-A3,Wed,Digital Logic Design Lab,SST1-402,T9,150,08:00,08:00,08:00
+S2-A3,Mon,University Elective 1 (Life and Learning),,,75,11:00,11:00,11:00
+S2-A3,Thu,University Elective 1 (Life and Learning),,,75,11:00,11:00,11:00
+S2-A4,Mon,Islamic thought and perspective,,,75,17:00,17:00,17:00
+S2-A4,Thu,Islamic thought and perspective,,,75,17:00,17:00,17:00
+S2-A4,Tue,English II (Communication & Presentation Skills),,,75,14:00,14:00,14:00
+S2-A4,Fri,English II (Communication & Presentation Skills),,,75,14:00,14:00,14:00
+S2-A4,Mon,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A4,Thu,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A4,Tue,Programming Fundamentals,SST2-505,T12,75,15:30,15:30,15:30
+S2-A4,Fri,Programming Fundamentals,SST2-505,T12,75,15:30,15:30,15:30
+S2-A4,Wed,Programming Fundamentals Lab,SST1-402,T11,150,14:00,14:00,14:00
+S2-A4,Tue,Digital Logic Design,SST2-505,T13,75,12:30,12:30,12:30
+S2-A4,Wed,Digital Logic Design,SST2-505,T13,75,12:30,12:30,12:30
+S2-A4,Fri,Digital Logic Design Lab,SST2-802,T9,150,11:00,11:00,17:00
+S2-A4,Mon,University Elective 1 (Life and Learning),,,75,11:00,11:00,11:00
+S2-A4,Thu,University Elective 1 (Life and Learning),,,75,11:00,11:00,11:00
+S2-A5,Tue,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-A5,Fri,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-A5,Wed,English II (Communication & Presentation Skills),,,75,15:30,15:30,15:30
+S2-A5,Sat,English II (Communication & Presentation Skills),,,75,15:30,15:30,15:30
+S2-A5,Wed,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A5,Sat,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A5,Tue,Programming Fundamentals,SST2-505,T12,75,17:00,17:00,17:00
+S2-A5,Fri,Programming Fundamentals,SST2-505,T12,75,17:00,17:00,17:00
+S2-A5,Thu,Programming Fundamentals Lab,SST2-502,T11,150,14:00,14:00,14:00
+S2-A5,Tue,Digital Logic Design,SST2-505,T13,75,14:00,14:00,14:00
+S2-A5,Thu,Digital Logic Design,SST2-505,T13,75,12:30,12:30,12:30
+S2-A5,Thu,Digital Logic Design Lab,SST2-802,T9,150,08:00,08:00,08:00
+S2-A5,Wed,University Elective 1 (Life and Learning),,,75,12:30,12:30,12:30
+S2-A5,Sat,University Elective 1 (Life and Learning),,,75,12:30,12:30,12:30
+S2-A6,Tue,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-A6,Fri,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-A6,Tue,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-A6,Fri,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-A6,Wed,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A6,Sat,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A6,Wed,Programming Fundamentals,SST2-505,T12,75,11:00,11:00,11:00
+S2-A6,Sat,Programming Fundamentals,SST2-505,T12,75,11:00,11:00,11:00
+S2-A6,Wed,Programming Fundamentals Lab,SST2-802,T11,150,08:00,08:00,08:00
+S2-A6,Thu,Digital Logic Design,SST2-505,T13,75,11:00,11:00,11:00
+S2-A6,Fri,Digital Logic Design,SST2-505,T13,75,14:00,14:00,14:00
+S2-A6,Thu,Digital Logic Design Lab,SST1-402,T14,150,08:00,08:00,08:00
+S2-A6,Wed,University Elective 1 (Life and Learning),,,75,12:30,12:30,12:30
+S2-A6,Sat,University Elective 1 (Life and Learning),,,75,12:30,12:30,12:30
+S2-A7,Tue,Islamic thought and perspective,,,75,12:30,12:30,12:30
+S2-A7,Fri,Islamic thought and perspective,,,75,17:00,17:00,17:00
+S2-A7,Mon,English II (Communication & Presentation Skills),,,75,15:30,15:30,15:30
+S2-A7,Thu,English II (Communication & Presentation Skills),,,75,15:30,15:30,15:30
+S2-A7,Mon,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A7,Thu,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A7,Wed,Programming Fundamentals,SST1-306B,T15,75,15:30,15:30,15:30
+S2-A7,Fri,Programming Fundamentals,SST1-306B,T15,75,15:30,15:30,15:30
+S2-A7,Tue,Programming Fundamentals Lab,SST1-302,T11,150,14:00,14:00,14:00
+S2-A7,Tue,Digital Logic Design,SST1-306B,T16,75,11:00,09:30,11:00
+S2-A7,Fri,Digital Logic Design,SST1-306B,T16,75,11:00,11:00,11:00
+S2-A7,Wed,Digital Logic Design Lab,SST1-402,T3,150,17:00,17:00,17:00
+S2-A7,Mon,University Elective 1 (Life and Learning),,,75,17:00,17:00,17:00
+S2-A7,Thu,University Elective 1 (Life and Learning),,,75,17:00,17:00,17:00
+S2-A8,Tue,Islamic thought and perspective,,,75,12:30,12:30,12:30
+S2-A8,Fri,Islamic thought and perspective,,,75,17:00,17:00,17:00
+S2-A8,Mon,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-A8,Thu,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-A8,Mon,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A8,Thu,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,14:00,14:00,14:00
+S2-A8,Wed,Programming Fundamentals,SST2-605,T15,75,17:00,17:00,14:00
+S2-A8,Fri,Programming Fundamentals,SST2-605,T15,75,14:00,14:00,14:00
+S2-A8,Wed,Programming Fundamentals Lab,SST2-802,T17,150,11:00,11:00,11:00
+S2-A8,Wed,Digital Logic Design,SST2-605,T16,75,14:00,14:00,15:30
+S2-A8,Fri,Digital Logic Design,SST2-605,T16,75,15:30,15:30,15:30
+S2-A8,Tue,Digital Logic Design Lab,SST1-302,T3,150,17:00,17:00,17:00
+S2-A8,Mon,University Elective 1 (Life and Learning),,,75,12:30,12:30,12:30
+S2-A8,Thu,University Elective 1 (Life and Learning),,,75,12:30,12:30,12:30
+S2-A9,Tue,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-A9,Fri,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-A9,Mon,English II (Communication & Presentation Skills),,,75,11:00,11:00,11:00
+S2-A9,Thu,English II (Communication & Presentation Skills),,,75,11:00,11:00,11:00
+S2-A9,Mon,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,12:30,12:30,12:30
+S2-A9,Thu,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,12:30,12:30,12:30
+S2-A9,Wed,Programming Fundamentals,SST2-605,T15,75,12:30,12:30,12:30
+S2-A9,Fri,Programming Fundamentals,SST2-605,T15,75,17:00,17:00,17:00
+S2-A9,Wed,Programming Fundamentals Lab,SST2-602,T17,150,17:00,17:00,17:00
+S2-A9,Tue,Digital Logic Design,SST1-405,T8,75,14:00,08:00,14:00
+S2-A9,Wed,Digital Logic Design,SST1-405,T8,75,09:30,08:00,09:30
+S2-A9,Wed,Digital Logic Design Lab,SST2-802,T3,150,14:00,14:00,14:00
+S2-A9,Mon,University Elective 1 (Life and Learning),,,75,14:00,14:00,14:00
+S2-A9,Thu,University Elective 1 (Life and Learning),,,75,14:00,14:00,14:00
+S2-A10,Tue,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-A10,Fri,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-A10,Tue,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-A10,Fri,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-A10,Mon,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,12:30,12:30,12:30
+S2-A10,Thu,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,12:30,12:30,12:30
+S2-A10,Wed,Programming Fundamentals,SST1-306B,T18,75,14:00,14:00,14:00
+S2-A10,Fri,Programming Fundamentals,SST1-306B,T18,75,14:00,14:00,14:00
+S2-A10,Thu,Programming Fundamentals Lab,SST1-602,T17,150,17:00,17:00,17:00
+S2-A10,Tue,Digital Logic Design,SST2-605,T16,75,14:00,14:00,14:00
+S2-A10,Thu,Digital Logic Design,SST2-605,T16,75,11:00,11:00,11:00
+S2-A10,Mon,Digital Logic Design Lab,SST2-502,T3,150,08:00,08:00,08:00
+S2-A10,Mon,University Elective 1 (Life and Learning),,,75,14:00,14:00,14:00
+S2-A10,Thu,University Elective 1 (Life and Learning),,,75,14:00,14:00,14:00
+S2-A11,Tue,Islamic thought and perspective,,,75,11:00,11:00,11:00
+S2-A11,Fri,Islamic thought and perspective,,,75,11:00,11:00,11:00
+S2-A11,Mon,English II (Communication & Presentation Skills),,,75,14:00,14:00,14:00
+S2-A11,Thu,English II (Communication & Presentation Skills),,,75,14:00,14:00,14:00
+S2-A11,Mon,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,15:30,15:30,15:30
+S2-A11,Thu,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,15:30,15:30,15:30
+S2-A11,Wed,Programming Fundamentals,SST2-1001,T19,75,11:00,11:00,11:00
+S2-A11,Fri,Programming Fundamentals,SST2-1005,T19,75,14:00,14:00,14:00
+S2-A11,Tue,Programming Fundamentals Lab,SST2-502,T10,150,08:00,08:00,08:00
+S2-A11,Wed,Digital Logic Design,SST2-1001,,75,08:00,08:00,08:00
+S2-A11,Fri,Digital Logic Design,SST2-1001,,75,08:00,08:00,08:00
+S2-A11,Mon,Digital Logic Design Lab,SST1-402,T20,150,11:00,08:00,11:00
+S2-A11,Mon,University Elective 1 (Life and Learning),,,75,17:00,17:00,17:00
+S2-A11,Thu,University Elective 1 (Life and Learning),,,75,17:00,17:00,17:00
+S2-A12,Wed,Islamic thought and perspective,,,75,12:30,12:30,12:30
+S2-A12,Sat,Islamic thought and perspective,,,75,12:30,12:30,12:30
+S2-A12,Wed,English II (Communication & Presentation Skills),,,75,08:00,08:00,08:00
+S2-A12,Sat,English II (Communication & Presentation Skills),,,75,08:00,08:00,08:00
+S2-A12,Mon,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,15:30,15:30,15:30
+S2-A12,Thu,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,15:30,15:30,15:30
+S2-A12,Tue,Programming Fundamentals,SST2-1001,T19,75,11:00,11:00,11:00
+S2-A12,Thu,Programming Fundamentals,SST2-1001,T19,75,11:00,11:00,11:00
+S2-A12,Mon,Programming Fundamentals Lab,SST1-302,T17,150,08:00,08:00,08:00
+S2-A12,Tue,Digital Logic Design,SST2-1001,,75,08:00,08:00,08:00
+S2-A12,Sat,Digital Logic Design,SST2-1001,,75,09:30,09:30,09:30
+S2-A12,Thu,Digital Logic Design Lab,SST1-302,T20,150,08:00,08:00,08:00
+S2-A12,Mon,University Elective 1 (Life and Learning),,,75,12:30,12:30,12:30
+S2-A12,Thu,University Elective 1 (Life and Learning),,,75,12:30,12:30,12:30
+S2-A13,Tue,Islamic thought and perspective,,,75,11:00,11:00,11:00
+S2-A13,Fri,Islamic thought and perspective,,,75,11:00,11:00,11:00
+S2-A13,Wed,English II (Communication & Presentation Skills),,,75,15:30,15:30,15:30
+S2-A13,Sat,English II (Communication & Presentation Skills),,,75,15:30,15:30,15:30
+S2-A13,Wed,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,11:00,11:00,11:00
+S2-A13,Sat,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,11:00,11:00,11:00
+S2-A13,Tue,Programming Fundamentals,SST2-505,T21,75,08:00,08:00,08:00
+S2-A13,Fri,Programming Fundamentals,SST2-1001,T21,75,15:30,15:30,15:30
+S2-A13,Thu,Programming Fundamentals Lab,SST1-302,T22,150,11:00,11:00,11:00
+S2-A13,Thu,Digital Logic Design,SST2-505,,75,08:00,08:00,08:00
+S2-A13,Sat,Digital Logic Design,SST2-505,,75,08:00,08:00,08:00
+S2-A13,Wed,Digital Logic Design Lab,SST1-302,T20,150,08:00,08:00,08:00
+S2-A13,Tue,University Elective 1 (Life and Learning),,,75,12:30,12:30,12:30
+S2-A13,Fri,University Elective 1 (Life and Learning),,,75,17:00,17:00,17:00
+S2-A14,Wed,Islamic thought and perspective,,,75,12:30,12:30,12:30
+S2-A14,Sat,Islamic thought and perspective,,,75,12:30,12:30,12:30
+S2-A14,Tue,English II (Communication & Presentation Skills),,,75,15:30,15:30,15:30
+S2-A14,Fri,English II (Communication & Presentation Skills),,,75,15:30,15:30,15:30
+S2-A14,Wed,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,11:00,11:00,11:00
+S2-A14,Sat,Multivariable Calculus-AI supporting 1 (Calculus-II),,,75,11:00,11:00,11:00
+S2-A14,Wed,Programming Fundamentals,SST2-505,T21,75,08:00,08:00,08:00
+S2-A14,Sat,Programming Fundamentals,SST2-605,T21,75,08:00,08:00,09:30
+S2-A14,Fri,Programming Fundamentals Lab,SST1-302,T22,150,11:00,11:00,11:00
+S2-A14,Tue,Digital Logic Design,SST1-306B,,75,17:00,17:00,17:00
+S2-A14,Thu,Digital Logic Design,SST2-1006,,75,17:00,17:00,17:00
+S2-A14,Thu,Digital Logic Design Lab,SST1-402,T20,150,14:00,14:00,14:00
+S2-A14,Tue,University Elective 1 (Life and Learning),,,75,12:30,12:30,12:30
+S2-A14,Fri,University Elective 1 (Life and Learning),,,75,17:00,17:00,17:00
+Bridge,Wed,Pre calculus,SST2-1006,,75,17:00,17:00,17:00
+Bridge,Sat,Pre calculus,SST2-1006,,75,17:00,17:00,17:00
+Bridge,Tue,Pre calculus,SST2-1006,,75,15:30,15:30,15:30
+Bridge,Thu,Pre calculus,SST2-1101,,75,15:30,15:30,15:30
+S3-A1,Mon,Data Structures,SST2-605,T23,75,09:30,09:30,09:30
+S3-A1,Wed,Data Structures Lab,SST2-502,T22,150,14:00,14:00,14:00
+S3-A1,Tue,Software Engineering,SST2-701,T24,75,09:30,09:30,09:30
+S3-A1,Fri,Software Engineering,SST2-701,T24,75,09:30,09:30,09:30
+S3-A1,Wed,Probability & Statistics (AI Supporting 3),SST2-505,,75,17:00,17:00,17:00
+S3-A1,Fri,Probability & Statistics (AI Supporting 3),SST2-505,,75,08:00,08:00,08:00
+S3-A1,Tue,Linear Algebra (AI Supporting 2),SST2-1005,,75,08:00,08:00,08:00
+S3-A1,Thu,Linear Algebra (AI Supporting 2),SST2-1001,,75,09:30,09:30,09:30
+S3-A1,Mon,Computer Organization & Assembly Language,SST2-505,,75,08:00,08:00,08:00
+S3-A1,Thu,Computer Organization & Assembly Language,SST2-605,,75,08:00,08:00,08:00
+S3-A1,Tue,Computer Organization & Assembly Language Lab,SST2-802,T7,150,11:00,11:00,11:00
+S3-A1,Fri,Civics and Community Engagement,SST2-1005,,75,11:00,11:00,11:00
+S3-A2,Wed,Data Structures,SST2-1005,T23,75,09:30,09:30,09:30
+S3-A2,Fri,Data Structures,SST2-1005,T23,75,09:30,09:30,09:30
+S3-A2,Mon,Data Structures Lab,SST1-302,T22,150,11:00,11:00,11:00
+S3-A2,Wed,Software Engineering,SST2-1005,T24,75,11:00,11:00,11:00
+S3-A2,Fri,Software Engineering,SST2-1006,T24,75,11:00,11:00,11:00
+S3-A2,Mon,Probability & Statistics (AI Supporting 3),SST2-1005,,75,09:30,09:30,09:30
+S3-A2,Tue,Linear Algebra (AI Supporting 2),SST2-1005,,75,11:00,11:00,11:00
+S3-A2,Thu,Linear Algebra (AI Supporting 2),SST2-1005,,75,11:00,11:00,11:00
+S3-A2,Mon,Computer Organization & Assembly Language,SST2-1005,,75,08:00,08:00,08:00
+S3-A2,Thu,Computer Organization & Assembly Language,SST2-1005,,75,08:00,08:00,08:00
+S3-A2,Tue,Computer Organization & Assembly Language Lab,SST2-802,T7,150,08:00,08:00,08:00
+S3-A2,Wed,Civics and Community Engagement,SST2-1005,,75,08:00,08:00,08:00
+S4-A1,Wed,Computer Networks,SST2-1001,,75,17:00,17:00,17:00
+S4-A1,Sat,Computer Networks,SST2-1001,,75,17:00,17:00,17:00
+S4-A1,Tue,Computer Networks Lab,SST1-302,T25,150,08:00,08:00,08:00
+S4-A1,Tue,Database Systems,SST1-701,T26,75,11:00,11:00,11:00
+S4-A1,Wed,Database Systems Lab,SST1-302,T27,150,11:00,11:00,11:00
+S4-A1,Tue,Programming for AI,SST1-306A,T28,75,12:30,12:30,12:30
+S4-A1,Fri,Programming for AI,SST2-1005,T28,75,08:00,08:00,08:00
+S4-A1,Thu,Programming for AI Lab,SST2-802,T5,150,17:00,17:00,17:00
+S4-A1,Thu,Professional Practices,SST2-1006,,75,15:30,15:30,15:30
+S4-A1,Sat,Professional Practices,SST2-1006,,75,14:00,14:00,14:00
+S4-A1,Wed,University Elective1 (Foriegn Language),,,75,15:30,15:30,15:30
+S4-A1,Sat,University Elective1 (Foriegn Language),,,75,15:30,15:30,15:30
+S4-A2,Mon,Computer Networks,SST2-505,T29,75,12:30,12:30,12:30
+S4-A2,Tue,Computer Networks,SST2-605,T29,75,12:30,12:30,12:30
+S4-A2,Wed,Computer Networks Lab,SST2-802,T5,150,17:00,17:00,17:00
+S4-A2,Tue,Database Systems,SST2-1001,T26,75,09:30,09:30,09:30
+S4-A2,Fri,Database Systems,SST2-1006,T26,75,14:00,14:00,14:00
+S4-A2,Wed,Database Systems Lab,SST1-302,T27,150,14:00,14:00,14:00
+S4-A2,Tue,Programming for AI,SST1-306B,T28,75,08:00,08:00,08:00
+S4-A2,Thu,Programming for AI,SST2-1006,T28,75,09:30,09:30,09:30
+S4-A2,Fri,Programming for AI Lab,SST2-502,T5,150,17:00,17:00,17:00
+S4-A2,Mon,Professional Practices,SST2-1001,,75,11:00,11:00,11:00
+S4-A2,Thu,Professional Practices,SST2-1001,,75,12:30,12:30,12:30
+S4-A2,Mon,University Elective1 (Foriegn Language),,,75,08:00,08:00,08:00
+S4-A2,Thu,University Elective1 (Foriegn Language),,,75,08:00,08:00,08:00
+S4-A3,Tue,Computer Networks,SST2-505,T29,75,11:00,11:00,11:00
+S4-A3,Wed,Computer Networks,SST2-1001,T29,75,12:30,12:30,12:30
+S4-A3,Mon,Computer Networks Lab,SST2-502,T30,150,14:00,14:00,14:00
+S4-A3,Wed,Database Systems,SST1-306A,T31,75,11:00,08:00,11:00
+S4-A3,Fri,Database Systems,SST1-306A,T31,75,14:00,14:00,14:00
+S4-A3,Mon,Database Systems Lab,SST2-802,T27,150,11:00,11:00,11:00
+S4-A3,Wed,Programming for AI,SST2-1001,T32,75,14:00,14:00,14:00
+S4-A3,Fri,Programming for AI,SST1-701,T32,75,15:30,09:30,15:30
+S4-A3,Thu,Programming for AI Lab,SST2-502,T33,150,11:00,11:00,11:00
+S4-A3,Tue,Professional Practices,SST1-701,,75,08:00,08:00,08:00
+S4-A3,Thu,Professional Practices,SST2-1001,,75,08:00,08:00,08:00
+S4-A3,Tue,University Elective1 (Foriegn Language),,,75,12:30,12:30,12:30
+S4-A3,Fri,University Elective1 (Foriegn Language),,,75,17:00,17:00,17:00
+S4-A4,Tue,Computer Networks,SST2-1005,T34,75,09:30,09:30,09:30
+S4-A4,Thu,Computer Networks,SST2-306B,T34,75,11:00,11:00,11:00
+S4-A4,Tue,Computer Networks Lab,SST2-502,T5,150,14:00,14:00,14:00
+S4-A4,Tue,Database Systems,SST2-1005,T35,75,12:30,12:30,12:30
+S4-A4,Fri,Database Systems,SST2-1101,T35,75,14:00,14:00,14:00
+S4-A4,Fri,Database Systems Lab,SST2-502,T36,150,08:00,08:00,08:00
+S4-A4,Mon,Programming for AI,SST2-1001,T37,75,12:30,12:30,12:30
+S4-A4,Thu,Programming for AI,SST1-306B,T37,75,08:00,08:00,08:00
+S4-A4,Sat,Programming for AI Lab,SST1-602,T33,150,11:00,11:00,11:00
+S4-A4,Tue,Professional Practices,SST2-605,T38,75,11:00,11:00,11:00
+S4-A4,Fri,Professional Practices,SST1-701,T38,75,11:00,11:00,11:00
+S4-A4,Mon,University Elective1 (Foriegn Language),,,75,09:30,09:30,09:30
+S4-A4,Thu,University Elective1 (Foriegn Language),,,75,09:30,09:30,09:30
+S4-A5,Tue,Computer Networks,SST1-306B,T34,75,12:30,11:00,12:30
+S4-A5,Fri,Computer Networks,SST1-306B,T34,75,09:30,09:30,09:30
+S4-A5,Thu,Computer Networks Lab,SST1-302,T36,150,14:00,14:00,14:00
+S4-A5,Wed,Database Systems,SST2-1005,T35,75,14:00,14:00,14:00
+S4-A5,Sat,Database Systems,SST2-1005,T35,75,14:00,11:00,14:00
+S4-A5,Fri,Database Systems Lab,SST1-302,T39,150,14:00,14:00,14:00
+S4-A5,Tue,Programming for AI,SST1-304B,T37,75,08:00,08:00,15:30
+S4-A5,Fri,Programming for AI,SST2-1101,T37,75,11:00,11:00,11:00
+S4-A5,Wed,Programming for AI Lab,SST1-302,T33,150,17:00,17:00,17:00
+S4-A5,Tue,Professional Practices,SST2-306B,T38,75,14:00,14:00,14:00
+S4-A5,Thu,Professional Practices,SST2-605,T38,75,17:00,17:00,17:00
+S4-A5,Wed,University Elective1 (Foriegn Language),,,75,15:30,15:30,15:30
+S4-A5,Sat,University Elective1 (Foriegn Language),,,75,15:30,15:30,15:30
+S4-A6,Wed,Computer Networks,SST2-605,T34,75,09:30,09:30,09:30
+S4-A6,Fri,Computer Networks,SST1-701,T34,75,08:00,08:00,08:00
+S4-A6,Tue,Computer Networks Lab,SST1-302,T30,150,11:00,11:00,11:00
+S4-A6,Wed,Database Systems,SST1-306B,T35,75,11:00,11:00,11:00
+S4-A6,Sat,Database Systems,SST2-505,T35,75,09:30,09:30,09:30
+S4-A6,Thu,Database Systems Lab,SST2-502,T39,150,08:00,08:00,08:00
+S4-A6,Tue,Programming for AI,SST1-306A,T37,75,12:30,12:30,12:30
+S4-A6,Fri,Programming for AI,SST2-605,T37,75,09:30,09:30,09:30
+S4-A6,Thu,Programming for AI Lab,SST2-802,T40,150,11:00,11:00,11:00
+S4-A6,Tue,Professional Practices,SST2-1006,,75,08:00,08:00,08:00
+S4-A6,Thu,Professional Practices,SST1-306B,,75,14:00,14:00,14:00
+S4-A6,Wed,University Elective1 (Foriegn Language),,,75,08:00,08:00,08:00
+S4-A6,Sat,University Elective1 (Foriegn Language),,,75,08:00,08:00,08:00
+S4-A7,Wed,Computer Networks,SST2-1005,T41,75,15:30,15:30,15:30
+S4-A7,Fri,Computer Networks,SST2-1005,T41,75,17:00,17:00,17:00
+S4-A7,Wed,Computer Networks Lab,SST1-606,T30,150,11:00,11:00,11:00
+S4-A7,Tue,Database Systems,SST1-701,T26,75,14:00,14:00,14:00
+S4-A7,Fri,Database Systems,SST1-306A,T26,75,15:30,15:30,15:30
+S4-A7,Thu,Database Systems Lab,SST2-802,T39,150,14:00,14:00,14:00
+S4-A7,Wed,Programming for AI,SST2-605,T28,75,08:00,08:00,08:00
+S4-A7,Sat,Programming for AI,SST2-605,T28,75,11:00,11:00,11:00
+S4-A7,Sat,Programming for AI Lab,SST1-606,T33,150,14:00,14:00,14:00
+S4-A7,Tue,Professional Practices,SST2-1001,,75,17:00,17:00,17:00
+S4-A7,Thu,Professional Practices,SST2-1001,,75,17:00,17:00,17:00
+S4-A7,Wed,University Elective1 (Foriegn Language),,,75,09:30,09:30,09:30
+S4-A7,Sat,University Elective1 (Foriegn Language),,,75,09:30,09:30,09:30
+S4-A8,Mon,Computer Networks,SST2-1005,T41,75,15:30,14:00,14:00
+S4-A8,Wed,Computer Networks,SST1-306B,T41,75,09:30,09:30,09:30
+S4-A8,Fri,Computer Networks Lab,SST1-606,T30,150,11:00,11:00,11:00
+S4-A8,Tue,Database Systems,SST1-306B,T31,75,15:30,12:30,15:30
+S4-A8,Wed,Database Systems,SST1-306B,T31,75,12:30,12:30,12:30
+S4-A8,Mon,Database Systems Lab,SST1-606,T39,150,11:00,11:00,11:00
+S4-A8,Mon,Programming for AI,SST2-505,T32,75,17:00,15:30,15:30
+S4-A8,Fri,Programming for AI,SST2-1001,T32,75,17:00,17:00,17:00
+S4-A8,Sat,Programming for AI Lab,SST2-802,T33,150,08:00,08:00,08:00
+S4-A8,Tue,Professional Practices,SST2-1005,,75,17:00,17:00,17:00
+S4-A8,Sat,Professional Practices,SST1-701,,75,12:30,12:30,12:30
+S4-A8,Wed,University Elective1 (Foriegn Language),,,75,11:00,11:00,11:00
+S4-A8,Sat,University Elective1 (Foriegn Language),,,75,11:00,11:00,11:00
+S4-A9,Tue,Computer Networks,SST1-701,T41,75,15:30,09:30,15:30
+S4-A9,Thu,Computer Networks,SST2-1005,T41,75,15:30,15:30,15:30
+S4-A9,Thu,Computer Networks Lab,SST1-606,T30,150,11:00,11:00,11:00
+S4-A9,Mon,Database Systems,SST1-306B,T31,75,11:00,09:30,09:30
+S4-A9,Wed,Database Systems,SST2-1001,T31,75,09:30,09:30,09:30
+S4-A9,Tue,Database Systems Lab,SST2-802,T39,150,17:00,14:00,17:00
+S4-A9,Wed,Programming for AI,SST2-1006,T32,75,11:00,11:00,11:00
+S4-A9,Sat,Programming for AI,SST2-1006,T32,75,11:00,11:00,11:00
+S4-A9,Sat,Programming for AI Lab,SST2-802,T40,150,14:00,14:00,14:00
+S4-A9,Wed,Professional Practices,SST2-1006,,75,08:00,08:00,08:00
+S4-A9,Sat,Professional Practices,SST2-1006,,75,08:00,08:00,08:00
+S4-A9,Mon,University Elective1 (Foriegn Language),,,75,08:00,08:00,08:00
+S4-A9,Thu,University Elective1 (Foriegn Language),,,75,08:00,08:00,08:00
+S5-A1,Mon,Operating System,SST2-605,,75,08:00,08:00,08:00
+S5-A1,Thu,Operating System,SST2-1006,,75,08:00,08:00,08:00
+S5-A1,Mon,Operating System Lab,SST1-606,T27,150,14:00,14:00,14:00
+S5-A1,Tue,Artificial Intelligence,SST1-306A,T42,75,14:00,14:00,14:00
+S5-A1,Wed,Artificial Intelligence,SST2-505,T42,75,15:30,15:30,15:30
+S5-A1,Tue,Analysis of Algorithms,SST2-1006,T43,75,11:00,11:00,11:00
+S5-A1,Thu,Analysis of Algorithms,SST2-1006,T43,75,11:00,11:00,11:00
+S5-A1,Mon,Machine Learning,SST1-306A,T44,75,09:30,09:30,09:30
+S5-A1,Thu,Machine Learning,SST2-1005,T44,75,09:30,09:30,09:30
+S5-A1,Sat,Machine Learning Lab,SST2-802,T45,150,17:00,17:00,17:00
+S5-A1,Wed,Innovation and entrepreneurship,,,75,14:00,14:00,14:00
+S5-A1,Sat,Innovation and entrepreneurship,,,75,14:00,14:00,14:00
+S5-A2,Mon,Operating System,SST2-1006,,75,08:00,08:00,08:00
+S5-A2,Fri,Operating System,SST2-1006,,75,08:00,08:00,08:00
+S5-A2,Thu,Operating System Lab,SST1-602,T27,150,14:00,14:00,14:00
+S5-A2,Mon,Artificial Intelligence,SST2-505,T42,75,09:30,09:30,09:30
+S5-A2,Thu,Artificial Intelligence,SST2-505,T42,75,09:30,09:30,09:30
+S5-A2,Sat,Analysis of Algorithms,SST2-502,,150,11:00,11:00,11:00
+S5-A2,Mon,Machine Learning,SST2-505,T29,75,11:00,11:00,11:00
+S5-A2,Wed,Machine Learning,SST1-701,T29,75,11:00,11:00,11:00
+S5-A2,Fri,Machine Learning Lab,SST2-802,T45,150,14:00,14:00,11:00
+S5-A2,Wed,Innovation and entrepreneurship,,,75,14:00,14:00,14:00
+S5-A2,Sat,Innovation and entrepreneurship,,,75,14:00,14:00,14:00
+S6-A1,Wed,Information Security,SST2-1006,T46,75,09:30,09:30,09:30
+S6-A1,Thu,Information Security,SST1-306A,T46,75,11:00,11:00,11:00
+S6-A1,Tue,Knowledge Representation & Reasoning,SST1-304B,T47,75,14:00,14:00,14:00
+S6-A1,Fri,Knowledge Representation & Reasoning,SST1-304B,T47,75,17:00,17:00,17:00
+S6-A1,Tue,Artificial Neural Networks & Deep Learning,SST1-602,T48,150,11:00,08:00,11:00
+S6-A1,Fri,Artificial Neural Networks & Deep Learning Lab,SST1-602,T40,150,11:00,11:00,11:00
+S6-A1,Wed,Technical & Business Writing- AI Supporting 4,,,75,12:30,12:30,12:30
+S6-A1,Sat,Technical & Business Writing- AI Supporting 4,,,75,12:30,12:30,12:30
+S6-A2,Tue,Information Security,SST2-1101,T46,75,14:00,14:00,14:00
+S6-A2,Fri,Information Security,SST1-306B,T46,75,08:00,08:00,08:00
+S6-A2,Tue,Knowledge Representation & Reasoning,SST2-1101,T47,75,15:30,15:30,15:30
+S6-A2,Thu,Knowledge Representation & Reasoning,SST2-505,T47,75,17:00,17:00,17:00
+S6-A2,Wed,Artificial Neural Networks & Deep Learning,SST2-1101,T49,75,12:30,12:30,12:30
+S6-A2,Fri,Artificial Neural Networks & Deep Learning,SST2-1101,T49,75,09:30,09:30,09:30
+S6-A2,Thu,Artificial Neural Networks & Deep Learning Lab,SST1-606,T40,150,14:00,08:00,14:00
+S6-A2,Wed,Technical & Business Writing- AI Supporting 4,,,75,11:00,11:00,11:00
+S6-A2,Sat,Technical & Business Writing- AI Supporting 4,,,75,11:00,11:00,11:00
+S6-A3,Wed,Information Security,SST1-304B,T50,75,17:00,09:30,17:00
+S6-A3,Sat,Information Security,SST2-1001,T50,75,11:00,08:00,12:30
+S6-A3,Mon,Knowledge Representation & Reasoning,SST1-306A,T47,75,15:30,15:30,15:30
+S6-A3,Thu,Knowledge Representation & Reasoning,SST1-306A,T47,75,15:30,15:30,15:30
+S6-A3,Fri,Artificial Neural Networks & Deep Learning,SST2-1006,T51,75,09:30,09:30,09:30
+S6-A3,Sat,Artificial Neural Networks & Deep Learning,SST2-1005,T51,75,09:30,09:30,11:00
+S6-A3,Sat,Artificial Neural Networks & Deep Learning Lab,SST2-502,T45,150,14:00,14:00,14:00
+S6-A3,Mon,Technical & Business Writing- AI Supporting 4,,,75,09:30,09:30,09:30
+S6-A3,Thu,Technical & Business Writing- AI Supporting 4,,,75,09:30,09:30,09:30
+S6-A4,Tue,Information Security,SST2-1006,T50,75,09:30,09:30,09:30
+S6-A4,Fri,Information Security,SST2-505,T50,75,09:30,09:30,09:30
+S6-A4,Mon,Knowledge Representation & Reasoning,SST2-1006,T52,75,14:00,09:30,09:30
+S6-A4,Thu,Knowledge Representation & Reasoning,SST1-304B,T52,75,12:30,12:30,12:30
+S6-A4,Fri,Artificial Neural Networks & Deep Learning,SST1-306A,T51,75,08:00,08:00,08:00
+S6-A4,Sat,Artificial Neural Networks & Deep Learning,SST1-304B,T51,75,12:30,12:30,12:30
+S6-A4,Tue,Artificial Neural Networks & Deep Learning Lab,SST1-606,T40,150,11:00,11:00,11:00
+S6-A4,Mon,Technical & Business Writing- AI Supporting 4,,,75,11:00,11:00,11:00
+S6-A4,Thu,Technical & Business Writing- AI Supporting 4,,,75,11:00,11:00,11:00
+S6-A5,Sat,Information Security,SST1-606,,150,08:00,08:00,08:00
+S6-A5,Tue,Knowledge Representation & Reasoning,SST1-306A,T52,75,15:30,15:30,15:30
+S6-A5,Thu,Knowledge Representation & Reasoning,SST1-306A,T52,75,14:00,14:00,14:00
+S6-A5,Mon,Artificial Neural Networks & Deep Learning,SST1-306A,T48,75,14:00,14:00,14:00
+S6-A5,Thu,Artificial Neural Networks & Deep Learning,SST2-605,T48,75,09:30,09:30,09:30
+S6-A5,Fri,Artificial Neural Networks & Deep Learning Lab,SST1-606,T45,150,08:00,08:00,08:00
+S6-A5,Mon,Technical & Business Writing- AI Supporting 4,,,75,12:30,12:30,12:30
+S6-A5,Thu,Technical & Business Writing- AI Supporting 4,,,75,12:30,12:30,12:30
+S6-A6,Tue,Information Security,SST1-306A,,75,17:00,17:00,17:00
+S6-A6,Fri,Information Security,SST1-306A,,75,17:00,17:00,17:00
+S6-A6,Mon,Knowledge Representation & Reasoning,SST1-304B,T52,75,12:30,08:00,12:30
+S6-A6,Wed,Knowledge Representation & Reasoning,SST2-1101,T52,75,11:00,11:00,17:00
+S6-A6,Mon,Artificial Neural Networks & Deep Learning,SST1-304B,T49,75,14:00,12:30,14:00
+S6-A6,Thu,Artificial Neural Networks & Deep Learning,SST1-701,T49,75,11:00,11:00,11:00
+S6-A6,Wed,Artificial Neural Networks & Deep Learning Lab,SST1-606,T45,150,14:00,14:00,14:00
+S6-A6,Tue,Technical & Business Writing- AI Supporting 4,,,75,14:00,14:00,14:00
+S6-A6,Fri,Technical & Business Writing- AI Supporting 4,,,75,14:00,14:00,14:00
+S7-A1,Wed,Research Paper Wrting and Presentation,,,75,12:30,12:30,12:30
+S7-A1,Sat,Research Paper Wrting and Presentation,,,75,12:30,12:30,12:30
+S7-A1,Wed,Islamic Studies,,,75,09:30,09:30,09:30
+S7-A1,Sat,Islamic Studies,,,75,09:30,09:30,09:30
+S8-A1,Mon,Professional Practices,SST2-1005,T53,75,11:00,11:00,11:00
+S8-A1,Thu,Professional Practices,SST2-605,T53,75,15:30,15:30,15:30
+S8-A1,Tue,University Elective-3 (Psychology of mind and Behaviour),,,75,15:30,15:30,15:30
+S8-A1,Fri,University Elective-3 (Psychology of mind and Behaviour),,,75,15:30,15:30,15:30
+S8-A1,Tue,University Elective-4 (Principle of Management),,,75,14:00,14:00,14:00
+S8-A1,Fri,University Elective-4 (Principle of Management),,,75,14:00,14:00,14:00
+S8-A2,Mon,Professional Practices,SST2-1005,T53,75,12:30,12:30,12:30
+S8-A2,Thu,Professional Practices,SST2-1005,T53,75,14:00,14:00,14:00
+S8-A2,Tue,University Elective-3 (Psychology of mind and Behaviour),,,75,15:30,15:30,15:30
+S8-A2,Fri,University Elective-3 (Psychology of mind and Behaviour),,,75,15:30,15:30,15:30
+S8-A2,Tue,University Elective-4 (Principle of Management),,,75,14:00,14:00,14:00
+S8-A2,Fri,University Elective-4 (Principle of Management),,,75,14:00,14:00,14:00
+Elective,Tue,Software Construction(4th sem) F2024,SST1-606,,150,17:00,17:00,17:00
+Elective,Mon,Web Technologies (4th sem) F2024,SST1-606,T54,75,08:00,08:00,08:00
+Elective,Fri,Web Technologies (4th sem) F2024,SST1-602,T54,75,14:00,14:00,14:00
+Elective,Tue,Web Technologies (4th sem) F2024,SST2-502,T54,75,11:00,11:00,11:00
+Elective,Fri,Web Technologies (4th sem) F2024,SST1-602,T54,75,15:30,15:30,15:30
+Elective,Tue,Mobile Applications (4th sem) F2024,SST1-606,T18,75,08:00,08:00,08:00
+Elective,Thu,Mobile Applications (4th sem) F2024,SST1-602,T18,75,17:00,17:00,17:00
+Elective,Fri,Mobile Applications (4th sem) F2024,SST1-602,T18,150,08:00,08:00,08:00
+Elective,Wed,Introduction to Robotics (4th sem) F2024,SST1-405,,150,11:00,11:00,11:00
+Elective,Sat,IoT(5th Sem) S2024376,SST1-602,,150,08:00,08:00,08:00
+Elective,Mon,IoT(5th Sem) S2024376,SST1-302,,150,17:00,17:00,17:00
+Elective,Mon,Data Visulaization(6th Sem) F2023376,SST2-605,,75,14:00,14:00,14:00
+Elective,Thu,Data Visulaization(6th Sem) F2023376,SST1-701,,75,17:00,17:00,17:00
+Elective,Tue,Data Visulaization(6th Sem) F2023376,SST1-701,,75,17:00,17:00,17:00
+Elective,Fri,Data Visulaization(6th Sem) F2023376,SST1-306B,,75,17:00,17:00,17:00
+Elective,Sat,Data Visualization(7th Sem) S2023376,SST1-302,,150,17:00,17:00,17:00
+Elective,Mon,Data Warehouse(6th Sem) F2023376,SST1-304B,T55,75,15:30,15:30,15:30
+Elective,Thu,Data Warehouse(6th Sem) F2023376,SST1-306B,T55,75,15:30,15:30,15:30
+Elective,Wed,Data Warehouse(6th Sem) F2023376,SST1-701,T55,165,11:00,11:00,11:00
+Elective,Mon,Big Data(6th Sem) F2023376,SST1-701,T56,75,14:00,14:00,14:00
+Elective,Thu,Big Data(6th Sem) F2023376,SST1-701,T56,75,12:30,12:30,12:30
+Elective,Wed,Big Data(6th Sem) F2023376,SST2-1006,T56,165,12:30,12:30,12:30
+Elective,Fri,Big Data(6th Sem) F2023376,SST2-1101,T56,75,08:00,08:00,08:00
+Elective,Mon,Big Data(7th Sem) S2023376,SST1-306B,T1,75,14:00,14:00,14:00
+Elective,Thu,Big Data(7th Sem) S2023376,SST2-505,T1,75,15:30,15:30,15:30
+Elective,Mon,Data Mining (8th Sem) F2022376,SST2-605,T57,75,11:00,11:00,11:00
+Elective,Thu,Data Mining (8th Sem) F2022376,SST1-701,T57,75,14:00,14:00,14:00
+Elective,Mon,Data Mining (8th Sem) F2022376,SST2-1001,T57,75,09:30,09:30,09:30
+Elective,Wed,Data Mining (8th Sem) F2022376,SST1-304B,T57,75,11:00,11:00,11:00
+S1-D1,Tue,Discrete Structures,SST2-605,T50,75,08:00,08:00,08:00
+S1-D1,Fri,Discrete Structures,SST2-605,T50,75,08:00,08:00,08:00
+S1-D1,Tue,Application of Information & Communication Technologies,SST1-306A,T2,75,11:00,11:00,11:00
+S1-D1,Fri,Application of Information & Communication Technologies,SST1-306A,T2,75,09:30,09:30,09:30
+S1-D1,Wed,Application of Information & Communication Technologies Lab,SST1-602,T5,150,14:00,14:00,14:00
+S1-D1,Tue,Applied Physics,SST2-505,,75,09:30,09:30,09:30
+S1-D1,Fri,Applied Physics,SST2-505,,75,11:00,11:00,11:00
+S1-D1,Wed,Applied Physics Lab,STD-609,,150,11:00,11:00,11:00
+S1-D1,Wed,Applied Physics Lab,STD-609,,150,11:00,11:00,11:00
+S1-D1,Mon,English I,,,75,08:00,08:00,08:00
+S1-D1,Thu,English I,,,75,08:00,08:00,08:00
+S1-D1,Mon,Calculus and Analytical Geometry (Cal-I),,,75,11:00,11:00,11:00
+S1-D1,Thu,Calculus and Analytical Geometry (Cal-I),,,75,11:00,11:00,11:00
+S1-D1,Mon,Pakistan:Ideology and Constitution of Pakistan,,,75,09:30,09:30,09:30
+S1-D1,Thu,Pakistan:Ideology and Constitution of Pakistan,,,75,09:30,09:30,09:30
+DSBridge,Mon,Algebra and Trigonometry,SST1-306A,,75,12:30,12:30,12:30
+DSBridge,Thu,Algebra and Trigonometry,SST2-304B,,75,14:00,14:00,14:00
+S2-D1,Wed,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-D1,Sat,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-D1,Wed,English II (Communication & Presentation Skills),,,75,14:00,14:00,14:00
+S2-D1,Sat,English II (Communication & Presentation Skills),,,75,14:00,14:00,14:00
+S2-D1,Tue,Multivariable Calculus-DS supporting 1 (Calculus-II),,,75,11:00,11:00,11:00
+S2-D1,Fri,Multivariable Calculus-DS supporting 1 (Calculus-II),,,75,11:00,11:00,11:00
+S2-D1,Tue,Programming Fundamentals,SST1-701,T58,75,12:30,12:30,12:30
+S2-D1,Thu,Programming Fundamentals,SST1-701,T58,75,09:30,09:30,09:30
+S2-D1,Fri,Programming Fundamentals Lab,SST1-402,T7,150,14:00,14:00,14:00
+S2-D1,Tue,Digital Logic Design,SST2-1101,,75,08:00,08:00,08:00
+S2-D1,Sat,Digital Logic Design,SST2-1005,,75,08:00,08:00,08:00
+S2-D1,Wed,Digital Logic Design Lab,SST1-402,T20,150,11:00,11:00,11:00
+S2-D1,Tue,University Elective 1 (Foreign Language),,,75,09:30,09:30,09:30
+S2-D1,Fri,University Elective 1 (Foreign Language),,,75,09:30,09:30,09:30
+S2-D2,Wed,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-D2,Sat,Islamic thought and perspective,,,75,15:30,15:30,15:30
+S2-D2,Wed,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-D2,Sat,English II (Communication & Presentation Skills),,,75,17:00,17:00,17:00
+S2-D2,Tue,Multivariable Calculus-DS supporting 1 (Calculus-II),,,75,11:00,11:00,11:00
+S2-D2,Fri,Multivariable Calculus-DS supporting 1 (Calculus-II),,,75,11:00,11:00,11:00
+S2-D2,Tue,Programming Fundamentals,SST1-304B,T58,75,15:30,15:30,08:00
+S2-D2,Wed,Programming Fundamentals,SST1-304B,T58,75,14:00,14:00,14:00
+S2-D2,Mon,Programming Fundamentals Lab,SST1-302,T17,150,14:00,14:00,14:00
+S2-D2,Mon,Digital Logic Design,SST2-1001,,75,17:00,17:00,17:00
+S2-D2,Sat,Digital Logic Design,SST2-1006,,75,09:30,09:30,09:30
+S2-D2,Fri,Digital Logic Design Lab,SST2-802,,150,08:00,08:00,08:00
+S2-D2,Wed,University Elective 1 (Foreign Language),,,75,11:00,11:00,11:00
+S2-D2,Sat,University Elective 1 (Foreign Language),,,75,11:00,11:00,11:00
+S2-D3,Tue,Islamic thought and perspective,,,75,11:00,11:00,11:00
+S2-D3,Fri,Islamic thought and perspective,,,75,11:00,11:00,11:00
+S2-D3,Wed,English II (Communication & Presentation Skills),,,75,12:30,12:30,12:30
+S2-D3,Sat,English II (Communication & Presentation Skills),,,75,12:30,12:30,12:30
+S2-D3,Tue,Multivariable Calculus-DS supporting 1 (Calculus-II),,,75,09:30,09:30,09:30
+S2-D3,Fri,Multivariable Calculus-DS supporting 1 (Calculus-II),,,75,09:30,09:30,09:30
+S2-D3,Wed,Programming Fundamentals,SST1-304B,T58,75,15:30,15:30,15:30
+S2-D3,Thu,Programming Fundamentals,SST2-605,T58,75,12:30,12:30,12:30
+S2-D3,Wed,Programming Fundamentals Lab,SST2-502,T25,150,17:00,17:00,17:00
+S2-D3,Thu,Digital Logic Design,SST2-1101,,75,09:30,09:30,09:30
+S2-D3,Sat,Digital Logic Design,SST1-306B,,75,08:00,08:00,08:00
+S2-D3,Tue,Digital Logic Design Lab,SST1-402,T14,150,14:00,14:00,14:00
+S2-D3,Tue,University Elective 1 (Foreign Language),,,75,17:00,17:00,17:00
+S2-D3,Fri,University Elective 1 (Foreign Language),,,75,17:00,17:00,17:00
+DSBridge,Wed,Pre calculus,SST2-1101,,75,09:30,09:30,09:30
+DSBridge,Sat,Pre calculus,SST2-1101,,75,09:30,09:30,09:30
+S3-D1,Mon,Data Structures,SST1-304B,T56,75,11:00,11:00,11:00
+S3-D1,Thu,Data Structures,SST1-304B,T56,75,11:00,11:00,11:00
+S3-D1,Wed,Data Structures Lab,SST1-602,T22,150,11:00,11:00,11:00
+S3-D1,Wed,Linear Algebra (DS Supporting 2),SST2-1101,,75,08:00,08:00,08:00
+S3-D1,Sat,Linear Algebra (DS Supporting 2),SST2-1101,,75,08:00,08:00,08:00
+S3-D1,Sat,Civics and Community Engagement,SST1-306B,,75,09:30,09:30,09:30
+S3-D1,Mon,Computer Organization and Assembly Language,SST2-1101,,75,08:00,08:00,08:00
+S3-D1,Thu,Computer Organization and Assembly Language,SST2-1101,,75,08:00,08:00,08:00
+S3-D1,Sat,Computer Organization and Assembly Language Lab,SST1-602,T7,150,14:00,14:00,14:00
+S3-D1,Thu,Software Engineering,SST2-605,T59,75,14:00,14:00,14:00
+S3-D1,Fri,Software Engineering,SST2-1005,T59,75,15:30,15:30,15:30
+S3-D1,Fri,Probability and Statistics (DS Supporting 3),SST2-1101,,75,17:00,17:00,17:00
+S3-D1,Sat,Probability and Statistics (DS Supporting 3),SST2-1101,,75,11:00,11:00,11:00
+S4-D1,Fri,Computer Networks,SST2-1006,T60,75,15:30,15:30,15:30
+S4-D1,Sat,Computer Networks,SST1-304B,T60,75,14:00,14:00,14:00
+S4-D1,Sat,Computer Networks Lab,SST2-502,T25,150,17:00,17:00,17:00
+S4-D1,Mon,Database Systems,SST1-304B,T61,75,09:30,09:30,09:30
+S4-D1,Thu,Database Systems,SST1-304B,T61,75,09:30,09:30,09:30
+S4-D1,Mon,Database Systems Lab,SST1-602,T36,150,14:00,14:00,14:00
+S4-D1,Tue,Professional Practices,SST2-1006,T53,75,14:00,14:00,14:00
+S4-D1,Thu,Professional Practices,SST1-306A,T53,75,12:30,12:30,12:30
+S4-D1,Tue,Univ. Elective 1 (Principle of Management),,,75,17:00,17:00,17:00
+S4-D1,Fri,Univ. Elective 1 (Principle of Management),,,75,17:00,17:00,17:00
+S4-D1,Mon,Introduction to Data Science,SST1-306A,T62,75,08:00,08:00,08:00
+S4-D1,Thu,Introduction to Data Science,SST1-306A,T62,75,08:00,08:00,08:00
+S4-D1,Sat,Introduction to Data Science Lab,SST2-802,T25,150,11:00,11:00,11:00
+S4-D2,Wed,Computer Networks,SST1-306A,T60,75,12:30,09:30,15:30
+S4-D2,Sat,Computer Networks,SST1-306A,T60,75,12:30,12:30,12:30
+S4-D2,Tue,Computer Networks Lab,SST2-502,T25,150,17:00,17:00,17:00
+S4-D2,Tue,Database Systems,SST2-1001,T61,75,15:30,15:30,15:30
+S4-D2,Fri,Database Systems,SST2-1001,T61,75,09:30,09:30,09:30
+S4-D2,Fri,Database Systems Lab,SST1-606,T36,150,14:00,14:00,14:00
+S4-D2,Thu,Professional Practices,SST1-304B,T63,75,15:30,14:00,15:30
+S4-D2,Sat,Professional Practices,SST1-306A,T63,75,11:00,11:00,11:00
+S4-D2,Wed,Univ. Elective 1 (Principle of Management),,,75,14:00,14:00,14:00
+S4-D2,Sat,Univ. Elective 1 (Principle of Management),,,75,14:00,14:00,14:00
+S4-D2,Wed,Introduction to Data Science,SST1-306B,T62,75,08:00,08:00,17:00
+S4-D2,Fri,Introduction to Data Science,SST1-304B,T62,75,08:00,08:00,08:00
+S4-D2,Thu,Introduction to Data Science Lab,SST1-302,T25,150,17:00,17:00,17:00
+S4-D3,Wed,Computer Networks,SST1-306A,T60,75,14:00,11:00,14:00
+S4-D3,Sat,Computer Networks,SST1-304B,T60,75,11:00,11:00,11:00
+S4-D3,Mon,Computer Networks Lab,SST1-602,T25,150,11:00,11:00,11:00
+S4-D3,Tue,Database Systems,SST2-1006,T61,75,12:30,12:30,12:30
+S4-D3,Fri,Database Systems,SST1-304B,T61,75,15:30,15:30,15:30
+S4-D3,Tue,Database Systems Lab,SST1-606,T36,150,14:00,14:00,14:00
+S4-D3,Wed,Professional Practices,SST2-1005,T63,75,12:30,12:30,12:30
+S4-D3,Sat,Professional Practices,SST2-1005,T63,75,12:30,12:30,12:30
+S4-D3,Tue,Univ. Elective 1 (Principle of Management),,,75,17:00,17:00,17:00
+S4-D3,Fri,Univ. Elective 1 (Principle of Management),,,75,17:00,17:00,17:00
+S4-D3,Mon,Introduction to Data Science,SST1-701,T62,75,09:30,09:30,09:30
+S4-D3,Wed,Introduction to Data Science,SST1-701,T62,75,09:30,09:30,15:30
+S4-D3,Sat,Introduction to Data Science Lab,SST2-502,T25,150,08:00,08:00,08:00
+S5-D1,Tue,Operating Systems,SST1-306A,,75,08:00,08:00,08:00
+S5-D1,Sat,Operating Systems,SST1-701,,75,08:00,08:00,08:00
+S5-D1,Sat,Operating Systems Lab,SST1-302,,150,14:00,14:00,14:00
+S5-D1,Mon,Innovation and entrepreneurship,,,75,08:00,08:00,08:00
+S5-D1,Thu,Innovation and entrepreneurship,,,75,08:00,08:00,08:00
+S5-D1,Tue,Data Mining,SST2-1101,T57,75,09:30,09:30,09:30
+S5-D1,Thu,Data Mining,SST2-1101,T57,75,11:00,11:00,11:00
+S5-D1,Wed,Data Mining Lab,SST1-606,,150,17:00,17:00,17:00
+S5-D1,Tue,Analysis of Algorithms,SST2-1101,T59,75,11:00,11:00,11:00
+S5-D1,Thu,Analysis of Algorithms,SST2-1101,T59,75,12:30,12:30,12:30
+S5-D1,Mon,Artificial Intelligence,SST1-306A,T42,75,11:00,11:00,11:00
+S5-D1,Thu,Artificial Intelligence,SST2-1006,T42,75,14:00,14:00,14:00
+S6-D1,Mon,Information Security,SST2-1001,,75,08:00,08:00,08:00
+S6-D1,Thu,Information Security,SST1-701,,75,08:00,08:00,08:00
+S6-D1,Wed,Advanced Statistics,SST2-1005,,75,17:00,17:00,17:00
+S6-D1,Sat,Advanced Statistics,SST2-1005,,75,17:00,17:00,17:00
+S6-D1,Wed,Technical & Business Writing,,,75,15:30,15:30,15:30
+S6-D1,Sat,Technical & Business Writing,,,75,15:30,15:30,15:30
+S6-D1,Mon,Data Warehousing & Business Intelligence,SST1-306B,T55,75,12:30,11:00,11:00
+S6-D1,Thu,Data Warehousing & Business Intelligence,SST1-306B,T55,75,12:30,09:30,09:30
+S6-D2,Wed,Information Security,SST1-701,,75,08:00,08:00,08:00
+S6-D2,Sat,Information Security,SST1-304B,,75,08:00,08:00,08:00
+S6-D2,Tue,Advanced Statistics,SST2-1006,,75,17:00,17:00,17:00
+S6-D2,Fri,Advanced Statistics,SST2-1006,,75,17:00,17:00,17:00
+S6-D2,Wed,Technical & Business Writing,,,75,09:30,09:30,09:30
+S6-D2,Sat,Technical & Business Writing,,,75,09:30,09:30,09:30
+S6-D2,Mon,Data Warehousing & Business Intelligence,SST2-1005,,75,17:00,17:00,17:00
+S6-D2,Thu,Data Warehousing & Business Intelligence,SST2-1005,,75,17:00,17:00,17:00
+S7-D1,Mon,Data Visualization,SST1-701,,75,08:00,08:00,08:00
+S7-D1,Fri,Data Visualization,SST1-701,,75,17:00,17:00,17:00
+S7-D1,Mon,University Elective-3 (Psychology of Mind and Behaviour),,,75,09:30,09:30,09:30
+S7-D1,Thu,University Elective-3 (Psychology of Mind and Behaviour),,,75,09:30,09:30,09:30
+S7-D1,Tue,Big Data Analytics,SST2-1101,T1,75,12:30,12:30,12:30
+S7-D1,Thu,Big Data Analytics,SST2-1101,T1,75,14:00,14:00,14:00
+S7-D1,Tue,Analysis of Algorithms,SST2-1005,T43,75,14:00,14:00,14:00
+S7-D1,Thu,Analysis of Algorithms,SST2-1006,T43,75,12:30,12:30,12:30
+S8-D1,Tue,University Elective-4 (Life and Learning),,,75,17:00,17:00,17:00
+S8-D1,Fri,University Elective-4 (Life and Learning),,,75,17:00,17:00,17:00
+S8-D1,Mon,Parallel and Distributed Computing,SST1-306B,T19,75,15:30,08:00,15:30
+S8-D1,Wed,Parallel and Distributed Computing,SST1-304B,T19,75,08:00,08:00,08:00
+S8-D1,Sat,Information Security,SST1-306A,,165,08:00,08:00,08:00
+DSElective,Sat,Software Construction(4th sem),SST1-302,,150,08:00,08:00,08:00
+DSElective,Mon,Web Technologies(4th sem),SST2-606,T54,75,09:30,09:30,09:30
+DSElective,Fri,Web Technologies(4th sem),SST1-302,T54,75,08:00,08:00,08:00
+DSElective,Mon,Web Technologies (4th sem),SST2-802,,150,08:00,08:00,08:00
+DSElective,Tue,Mobile Applications (4th sem),SST2-1101,,75,17:00,17:00,17:00
+DSElective,Thu,Mobile Applications (4th sem),SST2-1101,,75,17:00,17:00,17:00
+DSElective,Wed,Introduction to Robotics (4th sem),SST1-405,T64,150,14:00,14:00,14:00
+DSElective,Sat,IoT(5th Sem),SST1-302,,150,11:00,11:00,11:00
+DSElective,Tue,Software Validation and Verification(6th Sem),SST1-602,T24,150,14:00,14:00,14:00
+DSElective,Mon,Generative AI (6th Sem),SST1-602,T65,150,08:00,08:00,08:00
+DSElective,Wed,Generative AI (6th Sem),SST1-606,T65,150,08:00,08:00,08:00

@@ -1,0 +1,450 @@
+{
+  "data": {
+    "rooms": {
+      "C-201": 32,
+      "B-104": 45,
+      "A-302": 55
+    },
+    "sections": {
+      "A7": 30,
+      "A8": 39,
+      "A9": 47
+    },
+    "teachers": {
+      "Sara": [
+        0,
+        1
+      ],
+      "Hamza": [
+        1,
+        2
+      ],
+      "Ali": [
+        2,
+        3
+      ],
+      "Maha": [
+        3,
+        0
+      ],
+      "Bilal": [
+        0,
+        1
+      ]
+    },
+    "classes": [
+      [
+        "A7",
+        "Artificial Intelligence",
+        "Sara"
+      ],
+      [
+        "A7",
+        "Artificial Intelligence",
+        "Sara"
+      ],
+      [
+        "A7",
+        "Operating Systems",
+        "Hamza"
+      ],
+      [
+        "A7",
+        "Operating Systems",
+        "Hamza"
+      ],
+      [
+        "A7",
+        "Big Data",
+        "Ali"
+      ],
+      [
+        "A7",
+        "Big Data",
+        "Ali"
+      ],
+      [
+        "A7",
+        "Creative Writing",
+        "Maha"
+      ],
+      [
+        "A7",
+        "Creative Writing",
+        "Maha"
+      ],
+      [
+        "A7",
+        "Entrepreneurship",
+        "Bilal"
+      ],
+      [
+        "A7",
+        "Entrepreneurship",
+        "Bilal"
+      ],
+      [
+        "A8",
+        "Artificial Intelligence",
+        "Sara"
+      ],
+      [
+        "A8",
+        "Artificial Intelligence",
+        "Sara"
+      ],
+      [
+        "A8",
+        "Operating Systems",
+        "Hamza"
+      ],
+      [
+        "A8",
+        "Operating Systems",
+        "Hamza"
+      ],
+      [
+        "A8",
+        "Big Data",
+        "Ali"
+      ],
+      [
+        "A8",
+        "Big Data",
+        "Ali"
+      ],
+      [
+        "A8",
+        "Creative Writing",
+        "Maha"
+      ],
+      [
+        "A8",
+        "Creative Writing",
+        "Maha"
+      ],
+      [
+        "A8",
+        "Entrepreneurship",
+        "Bilal"
+      ],
+      [
+        "A8",
+        "Entrepreneurship",
+        "Bilal"
+      ],
+      [
+        "A9",
+        "Artificial Intelligence",
+        "Sara"
+      ],
+      [
+        "A9",
+        "Artificial Intelligence",
+        "Sara"
+      ],
+      [
+        "A9",
+        "Operating Systems",
+        "Hamza"
+      ],
+      [
+        "A9",
+        "Operating Systems",
+        "Hamza"
+      ],
+      [
+        "A9",
+        "Big Data",
+        "Ali"
+      ],
+      [
+        "A9",
+        "Big Data",
+        "Ali"
+      ],
+      [
+        "A9",
+        "Creative Writing",
+        "Maha"
+      ],
+      [
+        "A9",
+        "Creative Writing",
+        "Maha"
+      ],
+      [
+        "A9",
+        "Entrepreneurship",
+        "Bilal"
+      ],
+      [
+        "A9",
+        "Entrepreneurship",
+        "Bilal"
+      ]
+    ],
+    "blocked": []
+  },
+  "baseline": {
+    "plan": [
+      [
+        0,
+        "C-201"
+      ],
+      [
+        4,
+        "C-201"
+      ],
+      [
+        1,
+        "C-201"
+      ],
+      [
+        5,
+        "C-201"
+      ],
+      [
+        2,
+        "C-201"
+      ],
+      [
+        6,
+        "C-201"
+      ],
+      [
+        3,
+        "C-201"
+      ],
+      [
+        7,
+        "C-201"
+      ],
+      [
+        8,
+        "C-201"
+      ],
+      [
+        12,
+        "C-201"
+      ],
+      [
+        1,
+        "B-104"
+      ],
+      [
+        5,
+        "B-104"
+      ],
+      [
+        0,
+        "B-104"
+      ],
+      [
+        4,
+        "B-104"
+      ],
+      [
+        3,
+        "B-104"
+      ],
+      [
+        7,
+        "B-104"
+      ],
+      [
+        2,
+        "B-104"
+      ],
+      [
+        6,
+        "B-104"
+      ],
+      [
+        9,
+        "B-104"
+      ],
+      [
+        13,
+        "B-104"
+      ],
+      [
+        2,
+        "A-302"
+      ],
+      [
+        6,
+        "A-302"
+      ],
+      [
+        3,
+        "A-302"
+      ],
+      [
+        7,
+        "A-302"
+      ],
+      [
+        0,
+        "A-302"
+      ],
+      [
+        4,
+        "A-302"
+      ],
+      [
+        1,
+        "A-302"
+      ],
+      [
+        5,
+        "A-302"
+      ],
+      [
+        10,
+        "A-302"
+      ],
+      [
+        14,
+        "A-302"
+      ]
+    ],
+    "count": 30,
+    "hits": 16,
+    "conflicts": 0,
+    "gaps": 0,
+    "moved": 0,
+    "ms": 4.137
+  },
+  "optimized": {
+    "plan": [
+      [
+        9,
+        "C-201"
+      ],
+      [
+        16,
+        "C-201"
+      ],
+      [
+        5,
+        "C-201"
+      ],
+      [
+        1,
+        "C-201"
+      ],
+      [
+        2,
+        "C-201"
+      ],
+      [
+        14,
+        "C-201"
+      ],
+      [
+        8,
+        "C-201"
+      ],
+      [
+        15,
+        "C-201"
+      ],
+      [
+        0,
+        "C-201"
+      ],
+      [
+        4,
+        "C-201"
+      ],
+      [
+        1,
+        "B-104"
+      ],
+      [
+        5,
+        "B-104"
+      ],
+      [
+        10,
+        "B-104"
+      ],
+      [
+        14,
+        "B-104"
+      ],
+      [
+        6,
+        "B-104"
+      ],
+      [
+        11,
+        "B-104"
+      ],
+      [
+        16,
+        "B-104"
+      ],
+      [
+        0,
+        "B-104"
+      ],
+      [
+        13,
+        "B-104"
+      ],
+      [
+        17,
+        "B-104"
+      ],
+      [
+        0,
+        "A-302"
+      ],
+      [
+        4,
+        "A-302"
+      ],
+      [
+        9,
+        "A-302"
+      ],
+      [
+        13,
+        "A-302"
+      ],
+      [
+        18,
+        "A-302"
+      ],
+      [
+        10,
+        "A-302"
+      ],
+      [
+        12,
+        "A-302"
+      ],
+      [
+        19,
+        "A-302"
+      ],
+      [
+        1,
+        "A-302"
+      ],
+      [
+        5,
+        "A-302"
+      ]
+    ],
+    "count": 30,
+    "hits": 30,
+    "conflicts": 0,
+    "gaps": 0,
+    "moved": 0,
+    "ms": 69.768
+  },
+  "id": 4
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChronoAI · Weekly timetable</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#172538;font:15px 'Segoe UI',sans-serif}main,header{max-width:1220px;margin:auto;padding:0 4%}nav{background:#10263a;color:white}header,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{height:68px}header b{font-size:22px;letter-spacing:-1px}em{font-style:normal;color:#67dfc1}h1{font-size:clamp(28px,4vw,40px);letter-spacing:-1.6px;margin:0}main{padding-block:34px}p,small{color:#55687d}button,select,a{border:1px solid #cdd6e0;border-radius:9px;background:white;padding:10px 14px;font:inherit;color:inherit;cursor:pointer;text-decoration:none}a{background:#0d665b;color:white;border:0}a:hover,button:hover{filter:brightness(.94)}section{background:white;border:1px solid #dfe5ec;border-radius:16px;overflow:auto;margin:20px 0}table{border-collapse:collapse;width:100%;text-align:left;min-width:670px}th,td{border-bottom:1px solid #e9edf3;padding:12px 16px}th{font-size:13px;color:#506278;background:#fafbfd}tr:last-child td{border-bottom:0}#week{min-width:860px;table-layout:fixed}#week td{height:109px;padding:5px;border-right:1px solid #edf0f4}#week th:first-child{width:82px}article{border-radius:8px;background:var(--bg);color:#152d47;padding:11px;border-left:4px solid var(--bar);height:100%;font-size:14px;overflow-wrap:anywhere}article span{display:block;margin-top:7px;font-size:13px}strong{color:#07695c}h2{font-size:19px}details{padding:12px;color:#465c70}summary{cursor:pointer}pre{overflow:auto}
+@media print{button,a,details{display:none}main{padding:0}body{print-color-adjust:exact}#week{min-width:0}article{font-size:11px;padding:4px}section{overflow:visible}@page{size:landscape;margin:12mm}}
+</style>
+<nav><header><b>Chrono<em>AI</em></b><span>Academic scheduling &nbsp; / &nbsp; B01</span></header></nav>
+<main><div class="row"><h1>Weekly timetable</h1><div class="row"><button onclick="print()">Print / PDF</button><a href="schedule.csv" download>Export CSV</a></div></div>
+<p id="summary"></p>
+<section><table><thead><tr><th>Method</th><th>Scheduled</th><th>Conflicts</th><th>Preferred periods</th><th>Gaps</th><th>Solve time</th></tr></thead><tbody id="scores"></tbody></table></section>
+<div class="row"><h2>Optimized schedule</h2><div class="row"><label>Section &nbsp;<select id="filter"></select></label></div></div>
+<section><table id="week"></table></section>
+<small>Times are local. Each class occupies one period. Gaps count empty periods between a section’s classes on the same day.</small>
+<details><summary>Room and instructor closures</summary><pre id="blocks"></pre></details></main>
+<script>
+const result={"data": {"rooms": {"C-201": 32, "B-104": 45, "A-302": 55}, "sections": {"A7": 30, "A8": 39, "A9": 47}, "teachers": {"Sara": [0, 1], "Hamza": [1, 2], "Ali": [2, 3], "Maha": [3, 0], "Bilal": [0, 1]}, "classes": [["A7", "Artificial Intelligence", "Sara"], ["A7", "Artificial Intelligence", "Sara"], ["A7", "Operating Systems", "Hamza"], ["A7", "Operating Systems", "Hamza"], ["A7", "Big Data", "Ali"], ["A7", "Big Data", "Ali"], ["A7", "Creative Writing", "Maha"], ["A7", "Creative Writing", "Maha"], ["A7", "Entrepreneurship", "Bilal"], ["A7", "Entrepreneurship", "Bilal"], ["A8", "Artificial Intelligence", "Sara"], ["A8", "Artificial Intelligence", "Sara"], ["A8", "Operating Systems", "Hamza"], ["A8", "Operating Systems", "Hamza"], ["A8", "Big Data", "Ali"], ["A8", "Big Data", "Ali"], ["A8", "Creative Writing", "Maha"], ["A8", "Creative Writing", "Maha"], ["A8", "Entrepreneurship", "Bilal"], ["A8", "Entrepreneurship", "Bilal"], ["A9", "Artificial Intelligence", "Sara"], ["A9", "Artificial Intelligence", "Sara"], ["A9", "Operating Systems", "Hamza"], ["A9", "Operating Systems", "Hamza"], ["A9", "Big Data", "Ali"], ["A9", "Big Data", "Ali"], ["A9", "Creative Writing", "Maha"], ["A9", "Creative Writing", "Maha"], ["A9", "Entrepreneurship", "Bilal"], ["A9", "Entrepreneurship", "Bilal"]], "blocked": []}, "baseline": {"plan": [[0, "C-201"], [4, "C-201"], [1, "C-201"], [5, "C-201"], [2, "C-201"], [6, "C-201"], [3, "C-201"], [7, "C-201"], [8, "C-201"], [12, "C-201"], [1, "B-104"], [5, "B-104"], [0, "B-104"], [4, "B-104"], [3, "B-104"], [7, "B-104"], [2, "B-104"], [6, "B-104"], [9, "B-104"], [13, "B-104"], [2, "A-302"], [6, "A-302"], [3, "A-302"], [7, "A-302"], [0, "A-302"], [4, "A-302"], [1, "A-302"], [5, "A-302"], [10, "A-302"], [14, "A-302"]], "count": 30, "hits": 16, "conflicts": 0, "gaps": 0, "moved": 0, "ms": 4.137}, "optimized": {"plan": [[9, "C-201"], [16, "C-201"], [5, "C-201"], [1, "C-201"], [2, "C-201"], [14, "C-201"], [8, "C-201"], [15, "C-201"], [0, "C-201"], [4, "C-201"], [1, "B-104"], [5, "B-104"], [10, "B-104"], [14, "B-104"], [6, "B-104"], [11, "B-104"], [16, "B-104"], [0, "B-104"], [13, "B-104"], [17, "B-104"], [0, "A-302"], [4, "A-302"], [9, "A-302"], [13, "A-302"], [18, "A-302"], [10, "A-302"], [12, "A-302"], [19, "A-302"], [1, "A-302"], [5, "A-302"]], "count": 30, "hits": 30, "conflicts": 0, "gaps": 0, "moved": 0, "ms": 69.768}, "id": 4}, d=result.data, a=result.optimized, el=id=>document.getElementById(id);
+el('summary').textContent='Run '+result.id+'   ·   '+Object.keys(d.sections).length+' sections   ·   '+a.count+' meetings   ·   '+d.blocked.length+' closures   ·   '+a.moved+' assignments moved';
+for(const [title,m] of [['First fit',result.baseline],['Optimized',a]]){
+ const row=el('scores').insertRow();
+ for(const v of [title,m.count+' / '+d.classes.length,m.conflicts,m.hits+' / '+m.count,m.gaps,m.ms+' ms'])row.insertCell().textContent=v;
+ if(m===a)row.style.cssText='color:#096459;font-weight:600;background:#f1fbf8';
+}
+const filter=el('filter'), week=el('week');
+for(const s of Object.keys(d.sections))filter.add(new Option(s,s));
+filter.value=d.classes[0][0];
+el('blocks').textContent=d.blocked.map(([r,t])=>r+' · slot '+t).join('\n')||'All available';
+const colors=[['#e6efff','#5185df'],['#dbf5eb','#1e9478'],['#f1eafd','#9268ce'],['#fff1da','#dc923b'],['#ffe8eb','#ce6374']];
+const subjects=[...new Set(d.classes.map(x=>x[1]))];
+function draw(){
+ week.innerHTML='<thead><tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th></tr></thead>';
+ const body=week.createTBody();
+ for(let p=0;p<4;p++){
+  const row=body.insertRow();row.insertCell().textContent=['08:00','09:30','11:00','13:00'][p];
+  for(let day=0;day<5;day++){
+   const cell=row.insertCell(),slot=day*4+p;
+   const i=a.plan.findIndex(([t],j)=>t===slot&&d.classes[j][0]===filter.value);
+   cell.title='Slot '+slot;
+   if(i<0)continue;
+   const [,course,teacher]=d.classes[i],box=document.createElement('article');
+   const [bg,bar]=colors[subjects.indexOf(course)%5];
+   box.style.cssText='--bg:'+bg+';--bar:'+bar;
+   const b=document.createElement('b'),s=document.createElement('span');
+   b.textContent=course;s.textContent=teacher+' · '+a.plan[i][1];
+   box.append(b,s);cell.append(box);
+  }
+ }
+}
+filter.onchange=draw;draw();
+</script></html>

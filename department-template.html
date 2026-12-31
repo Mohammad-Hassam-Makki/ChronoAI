@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ChronoAI | AI department</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#172e46;font:15px/1.5 "Segoe UI",sans-serif}header{background:#112c43;color:white}main,nav{width:min(1140px,94%);margin:auto}nav,.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}nav{padding:18px 0}nav b{font-size:22px}em{color:#79e4ce;font-style:normal}main{padding:26px 0}h1{font-size:clamp(30px,4vw,42px);letter-spacing:-1.5px;margin:0}h2{font-size:19px;margin:0}p,small{color:#51667b}p{margin:7px 0 16px}section,details,.tile{background:white;border:1px solid #dde6ef;border-radius:15px;padding:20px;overflow:auto;margin:14px 0}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{margin:0}.tile b{display:block;font-size:26px;letter-spacing:-.6px}.tile:last-child{background:#096456;color:white}.tile:last-child small{color:#c7f6e7}button,select{font:inherit;color:inherit;background:white;border:1px solid #cad8df;border-radius:8px;padding:8px 11px;cursor:pointer}button{background:#116a5e;color:white;border:0}table{width:100%;min-width:750px;text-align:left;border-collapse:collapse;margin-top:10px}td,th{padding:10px;border-bottom:1px solid #e3ebf0}th{color:#51687b;background:#f4f7fb;font-size:13px}tr.move{background:#e4f7ef;color:#00584d}summary{cursor:pointer;font-weight:600}.review{border-left:5px solid #cf8828}.chart{display:grid;grid-template-columns:95px 1fr 78px;align-items:center;gap:7px 12px}.line{height:10px;border-radius:4px;background:#dce7ed;overflow:hidden}.line div{background:#138474;height:100%}.chart span{font-size:14px}footer{padding:8px;color:#51687b}li{margin:6px 0}
+@media(max-width:620px){.summary{grid-template-columns:1fr;gap:7px}.tile{padding:11px 16px}.tile b{display:inline;margin-right:12px}section{padding:13px}}
+@media print{@page{size:landscape;margin:10mm}body{background:white}details,header,button,footer,.chart{display:none}section{overflow:visible;padding:5px}td,th{padding:4px}.tile:last-child{color:inherit}.tile:last-child small{color:inherit}}
+</style>
+<header><nav><b>Chrono<em>AI</em></b>UMT Lahore · Spring 2026 · Planning study</nav></header>
+<main><h1>AI department timetable</h1><p>Eight semesters · 39 section groups · 470 timed entries. Gaps include breaks between classes. Totals add section hours without weighting by enrollment.</p>
+<div class="summary" id="summary"></div>
+<section><div class="bar"><h2>Weekly gaps by section</h2><div><select aria-label="Semester" id="sem"></select> <select aria-label="Section" id="group"></select></div></div>
+<p id="note"></p><div class="chart" id="chart"></div></section>
+<section><div class="bar"><h2 id="title"></h2><div><select aria-label="Method" id="method"><option>Original</option><option>Greedy</option><option selected>Optimized</option></select> <button id="download">Export CSV</button> <button id="print">Print</button></div></div>
+<p>Green rows changed time. Missing rooms and faculty appear as dashes. T codes are pseudonyms.</p>
+<table><thead><tr><th>Day</th><th>Time</th><th>Course</th><th>Room</th><th>Faculty</th><th>Original start</th></tr></thead><tbody id="week"></tbody></table></section>
+<details open><summary>16 proposed changes across 13 groups</summary><ol id="changes"></ol></details>
+<details class="review" open><summary>8 existing overlaps to review · 0 new overlaps</summary><p>Split labs may be intentional. The model keeps both entries in each pair fixed. Check student membership and shared rooms before acting.</p><ol id="flags"></ol></details>
+<details><summary>42 section rows with no published meeting time</summary><ol id="missing"></ol></details>
+<footer>These are proposed times only. Room capacity, travel, breaks, attendance in electives and availability outside the workbook remain unverified. Days, durations, assigned rooms and faculty stay unchanged. Shared courses count once per attending section group. The calculated schedule is a local improvement, with no guarantee of a global optimum.</footer></main>
+<script>
+const data=__DATA__,events=data.events,res=data.results,by=id=>document.getElementById(id)
+const day=['Mon','Tue','Wed','Thu','Fri','Sat'],clock=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0')
+const hours=t=>Math.floor(t/60)+'h '+t%60+'m'
+const sem=by('sem'),group=by('group'),method=by('method')
+function add(parent,tag,text){const x=document.createElement(tag);x.textContent=text;parent.append(x);return x}
+for(const [label,m] of Object.entries(res)){
+ const t=add(by('summary'),'div','');t.className='tile';add(t,'b',hours(m.total));add(t,'small',label+' · '+m.moved+' moves')
+}
+const label=e=>e.g+' '+(e.s&&e.s.includes('-')?e.s+' ':'')+e.title
+for(const [i,e] of events.entries())if(e.t!==res.Optimized.times[i])add(by('changes'),'li',label(e)+' · '+day[e.d]+' · '+clock(e.t)+' → '+clock(res.Optimized.times[i])+' · '+e.r)
+for(const [i,j] of data.flags){let a=events[i],b=events[j];add(by('flags'),'li',day[a.d]+' · '+label(a)+' '+clock(a.t)+' ('+a.r+') / '+label(b)+' '+clock(b.t)+' ('+b.r+')')}
+for(const [g,x] of data.missing)add(by('missing'),'li',g+' · '+x)
+for(let i=1;i<=8;i++)sem.add(new Option('Semester '+i,'S'+i))
+sem.value='S4'
+function groups(){
+ group.replaceChildren()
+ for(const g of Object.keys(res.Original.gaps))if(g.startsWith(sem.value+'-'))group.add(new Option(g.split('-')[1],g))
+ if(sem.value==='S4')group.value='S4-A9'
+ draw()
+}
+function draw(){
+ const g=group.value,plan=res[method.value],saved=res.Original.gaps[g]-res.Optimized.gaps[g]
+ by('title').textContent=g+' · '+method.value
+ by('note').textContent=hours(saved)+' saved in '+g+' · '+data.missing.filter(x=>x[0]===g).length+' untimed rows · '+data.flags.filter(pair=>pair.some(i=>events[i].g===g)).length+' flagged pairs'
+ const chart=by('chart');chart.replaceChildren()
+ const max=Math.max(1,...Object.values(res).map(m=>m.gaps[g]))
+ for(const [key,m] of Object.entries(res)){add(chart,'span',key);const bar=add(chart,'div','');bar.className='line';add(bar,'div','').style.width=(100*m.gaps[g]/max)+'%';add(chart,'span',hours(m.gaps[g]))}
+ const body=by('week');body.replaceChildren()
+ const csv=[['Day','Time','Course','Room','Faculty','Original start']]
+ events.map((e,i)=>({...e,start:plan.times[i]})).filter(e=>e.g===g).sort((a,b)=>a.d-b.d||a.start-b.start).forEach(e=>{
+ const values=[day[e.d],clock(e.start)+'–'+clock(e.start+e.l),e.title+(e.s&&e.s.includes('-')?' · '+e.s:''),e.r||'—',e.f||'—',clock(e.t)]
+ const tr=body.insertRow();if(e.start!==e.t)tr.className='move'
+ values.forEach(x=>tr.insertCell().textContent=x);csv.push(values)
+ })
+ by('download').onclick=()=>{const a=document.createElement('a');a.download=g+'-'+method.value+'.csv';a.href=URL.createObjectURL(new Blob(['\uFEFF'+csv.map(r=>r.map(x=>'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n')]));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+}
+sem.onchange=groups;group.onchange=method.onchange=draw;by('print').onclick=()=>window.print();groups()
+</script></html>

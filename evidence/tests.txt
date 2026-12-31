@@ -1,0 +1,43 @@
+test_gaps (test_combined.Combined.test_gaps) ... ok
+test_groups (test_combined.Combined.test_groups) ... ok
+test_occupancy (test_combined.Combined.test_occupancy) ... ok
+test_shared (test_combined.Combined.test_shared) ... ok
+test_coverage (test_department.Department.test_coverage) ... ok
+test_no_new_collisions (test_department.Department.test_no_new_collisions) ... ok
+test_savings (test_department.Department.test_savings) ... ok
+test_counts_and_times (test_pilot.Pilot.test_counts_and_times) ... ok
+test_interval_conflict (test_pilot.Pilot.test_interval_conflict) ... ok
+test_invariants (test_pilot.Pilot.test_invariants) ... ok
+test_minutes (test_pilot.Pilot.test_minutes) ... ok
+test_actual_assignment (test_rooms.RoomFinder.test_actual_assignment) ... ok
+test_filters_and_boundaries (test_rooms.RoomFinder.test_filters_and_boundaries) ... ok
+test_mixed_conflict (test_rooms.RoomFinder.test_mixed_conflict) ... ok
+test_unknowns (test_rooms.RoomFinder.test_unknowns) ... ok
+test_bad_teacher (test_scheduler.Schedule.test_bad_teacher) ... ok
+test_collision (test_scheduler.Schedule.test_collision) ... ok
+test_new_input_and_exports (test_scheduler.Schedule.test_new_input_and_exports) ... ok
+test_repair (test_scheduler.Schedule.test_repair) ... ok
+test_timeout (test_scheduler.Schedule.test_timeout) ... ok
+test_tiny_rooms (test_scheduler.Schedule.test_tiny_rooms) ... ok
+test_week (test_scheduler.Schedule.test_week) ... ok
+test_isolation (test_server.Dashboard.test_isolation) ... 127.0.0.1 - - [31/Dec/2026 22:11:39] "GET /runs.sqlite HTTP/1.1" 404 -
+127.0.0.1 - - [31/Dec/2026 22:11:39] "GET /latest HTTP/1.1" 403 -
+ok
+test_session (test_server.Dashboard.test_session) ... 127.0.0.1 - - [31/Dec/2026 22:11:39] "GET /latest HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:11:39] "GET /sample HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:11:39] "POST /solve HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:11:39] "POST /solve HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:11:39] "POST /solve HTTP/1.1" 400 -
+127.0.0.1 - - [31/Dec/2026 22:11:39] "GET /latest HTTP/1.1" 200 -
+ok
+test_absence (test_studio.Studio.test_absence) ... ok
+test_bad_times (test_studio.Studio.test_bad_times) ... ok
+test_compact (test_studio.Studio.test_compact) ... ok
+test_no_room (test_studio.Studio.test_no_room) ... ok
+test_real_repair (test_studio.Studio.test_real_repair) ... ok
+test_room_size (test_studio.Studio.test_room_size) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 3.349s
+
+OK

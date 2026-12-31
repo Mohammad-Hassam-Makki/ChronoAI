@@ -1,0 +1,67 @@
+{
+  "rooms": {
+    "C-201": 32,
+    "B-104": 45,
+    "A-302": 55
+  },
+  "sections": {
+    "A7": 30,
+    "A8": 39,
+    "A9": 47
+  },
+  "teachers": {
+    "Sara": [
+      0,
+      1
+    ],
+    "Hamza": [
+      1,
+      2
+    ],
+    "Ali": [
+      2,
+      3
+    ],
+    "Maha": [
+      3,
+      0
+    ],
+    "Bilal": [
+      0,
+      1
+    ]
+  },
+  "classes": [
+    [ "A7", "Artificial Intelligence", "Sara" ],
+    [ "A7", "Artificial Intelligence", "Sara" ],
+    [ "A7", "Operating Systems", "Hamza" ],
+    [ "A7", "Operating Systems", "Hamza" ],
+    [ "A7", "Big Data", "Ali" ],
+    [ "A7", "Big Data", "Ali" ],
+    [ "A7", "Creative Writing", "Maha" ],
+    [ "A7", "Creative Writing", "Maha" ],
+    [ "A7", "Entrepreneurship", "Bilal" ],
+    [ "A7", "Entrepreneurship", "Bilal" ],
+    [ "A8", "Artificial Intelligence", "Sara" ],
+    [ "A8", "Artificial Intelligence", "Sara" ],
+    [ "A8", "Operating Systems", "Hamza" ],
+    [ "A8", "Operating Systems", "Hamza" ],
+    [ "A8", "Big Data", "Ali" ],
+    [ "A8", "Big Data", "Ali" ],
+    [ "A8", "Creative Writing", "Maha" ],
+    [ "A8", "Creative Writing", "Maha" ],
+    [ "A8", "Entrepreneurship", "Bilal" ],
+    [ "A8", "Entrepreneurship", "Bilal" ],
+    [ "A9", "Artificial Intelligence", "Sara" ],
+    [ "A9", "Artificial Intelligence", "Sara" ],
+    [ "A9", "Operating Systems", "Hamza" ],
+    [ "A9", "Operating Systems", "Hamza" ],
+    [ "A9", "Big Data", "Ali" ],
+    [ "A9", "Big Data", "Ali" ],
+    [ "A9", "Creative Writing", "Maha" ],
+    [ "A9", "Creative Writing", "Maha" ],
+    [ "A9", "Entrepreneurship", "Bilal" ],
+    [ "A9", "Entrepreneurship", "Bilal" ]
+  ],
+  "blocked": []
+}

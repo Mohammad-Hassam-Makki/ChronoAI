@@ -1,0 +1,2743 @@
+{
+ "events": [
+  {
+   "section": "A7",
+   "code": "CC251",
+   "day": 2,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": "F1"
+  },
+  {
+   "section": "A7",
+   "code": "CC251",
+   "day": 4,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": "F1"
+  },
+  {
+   "section": "A7",
+   "code": "CC251L",
+   "day": 2,
+   "start": 660,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": "F2"
+  },
+  {
+   "section": "A7",
+   "code": "CC230",
+   "day": 1,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": "F3"
+  },
+  {
+   "section": "A7",
+   "code": "CC230",
+   "day": 4,
+   "start": 930,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": "F3"
+  },
+  {
+   "section": "A7",
+   "code": "CC230L",
+   "day": 3,
+   "start": 840,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": "F4"
+  },
+  {
+   "section": "A7",
+   "code": "AI271",
+   "day": 2,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": "F5"
+  },
+  {
+   "section": "A7",
+   "code": "AI271",
+   "day": 5,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": "F5"
+  },
+  {
+   "section": "A7",
+   "code": "AI271L",
+   "day": 5,
+   "start": 840,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": "F6"
+  },
+  {
+   "section": "A7",
+   "code": "HU201",
+   "day": 1,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "A7",
+   "code": "HU201",
+   "day": 3,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "A7",
+   "code": "SD222",
+   "day": 2,
+   "start": 570,
+   "length": 75,
+   "room": "",
+   "teacher": ""
+  },
+  {
+   "section": "A7",
+   "code": "SD222",
+   "day": 5,
+   "start": 570,
+   "length": 75,
+   "room": "",
+   "teacher": ""
+  },
+  {
+   "section": "A8",
+   "code": "CC251",
+   "day": 0,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": "F1"
+  },
+  {
+   "section": "A8",
+   "code": "CC251",
+   "day": 2,
+   "start": 570,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": "F1"
+  },
+  {
+   "section": "A8",
+   "code": "CC251L",
+   "day": 4,
+   "start": 660,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": "F2"
+  },
+  {
+   "section": "A8",
+   "code": "CC230",
+   "day": 1,
+   "start": 930,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": "F7"
+  },
+  {
+   "section": "A8",
+   "code": "CC230",
+   "day": 2,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": "F7"
+  },
+  {
+   "section": "A8",
+   "code": "CC230L",
+   "day": 0,
+   "start": 660,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": "F4"
+  },
+  {
+   "section": "A8",
+   "code": "AI271",
+   "day": 0,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": "F8"
+  },
+  {
+   "section": "A8",
+   "code": "AI271",
+   "day": 4,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": "F8"
+  },
+  {
+   "section": "A8",
+   "code": "AI271L",
+   "day": 5,
+   "start": 480,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": "F6"
+  },
+  {
+   "section": "A8",
+   "code": "HU201",
+   "day": 1,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "A8",
+   "code": "HU201",
+   "day": 5,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "A8",
+   "code": "SD222",
+   "day": 2,
+   "start": 660,
+   "length": 75,
+   "room": "",
+   "teacher": ""
+  },
+  {
+   "section": "A8",
+   "code": "SD222",
+   "day": 5,
+   "start": 660,
+   "length": 75,
+   "room": "",
+   "teacher": ""
+  },
+  {
+   "section": "A9",
+   "code": "CC251",
+   "day": 1,
+   "start": 930,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": "F1"
+  },
+  {
+   "section": "A9",
+   "code": "CC251",
+   "day": 3,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": "F1"
+  },
+  {
+   "section": "A9",
+   "code": "CC251L",
+   "day": 3,
+   "start": 660,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": "F2"
+  },
+  {
+   "section": "A9",
+   "code": "CC230",
+   "day": 0,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": "F7"
+  },
+  {
+   "section": "A9",
+   "code": "CC230",
+   "day": 2,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": "F7"
+  },
+  {
+   "section": "A9",
+   "code": "CC230L",
+   "day": 1,
+   "start": 1020,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": "F4"
+  },
+  {
+   "section": "A9",
+   "code": "AI271",
+   "day": 2,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": "F8"
+  },
+  {
+   "section": "A9",
+   "code": "AI271",
+   "day": 5,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": "F8"
+  },
+  {
+   "section": "A9",
+   "code": "AI271L",
+   "day": 5,
+   "start": 840,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": "F9"
+  },
+  {
+   "section": "A9",
+   "code": "HU201",
+   "day": 2,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "A9",
+   "code": "HU201",
+   "day": 5,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "A9",
+   "code": "SD222",
+   "day": 0,
+   "start": 480,
+   "length": 75,
+   "room": "",
+   "teacher": ""
+  },
+  {
+   "section": "A9",
+   "code": "SD222",
+   "day": 3,
+   "start": 480,
+   "length": 75,
+   "room": "",
+   "teacher": ""
+  }
+ ],
+ "blocks": [
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 570,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 570,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 660,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 480,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 480,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 930,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 930,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 660,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 840,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 1020,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 660,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 480,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": "F3"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": "F5"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": "F5"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 1020,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 1020,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": "F3"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": "F3"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": "F5"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": "F5"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 840,
+   "length": 150,
+   "room": "",
+   "teacher": "F2"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": "F7"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": "F7"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": "F8"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 930,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": "F8"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 660,
+   "length": 150,
+   "room": "",
+   "teacher": "F6"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 660,
+   "length": 150,
+   "room": "",
+   "teacher": "F6"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 570,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 840,
+   "length": 150,
+   "room": "",
+   "teacher": "F4"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 1020,
+   "length": 150,
+   "room": "",
+   "teacher": "F6"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 660,
+   "length": 150,
+   "room": "",
+   "teacher": "F2"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 480,
+   "length": 150,
+   "room": "",
+   "teacher": "F4"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 660,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": "F9"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 840,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 570,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 1020,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 840,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 660,
+   "length": 150,
+   "room": "",
+   "teacher": "F9"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 840,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": "F9"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 930,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 930,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 660,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": "F9"
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 480,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 930,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 480,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 1020,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 1020,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 840,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 1020,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-606",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-606",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 1020,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 1020,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 1020,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 930,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 660,
+   "length": 165,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 750,
+   "length": 165,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 570,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 660,
+   "length": 75,
+   "room": "SST2-505",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 570,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 480,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 570,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-605",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 660,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 930,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 570,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 840,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 840,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 840,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 570,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 570,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 1020,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 660,
+   "length": 75,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 480,
+   "length": 75,
+   "room": "SST2-1001",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 750,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 1020,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 480,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 4,
+   "start": 1020,
+   "length": 75,
+   "room": "SST1-701",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 1,
+   "start": 840,
+   "length": 75,
+   "room": "SST2-1005",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 3,
+   "start": 750,
+   "length": 75,
+   "room": "SST2-1006",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 930,
+   "length": 75,
+   "room": "SST1-306B",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 5,
+   "start": 480,
+   "length": 165,
+   "room": "SST1-306A",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 0,
+   "start": 480,
+   "length": 150,
+   "room": "SST2-802",
+   "teacher": ""
+  },
+  {
+   "section": "",
+   "code": "",
+   "day": 2,
+   "start": 480,
+   "length": 150,
+   "room": "SST1-606",
+   "teacher": ""
+  }
+ ],
+ "unparsed": 0
+}

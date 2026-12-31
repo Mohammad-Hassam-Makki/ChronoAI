@@ -1,0 +1,454 @@
+S1-A1	CC141	Discrete Structures	A1	T1			11:00-12:15(SST1-304B)			11:00-12:15(SST1-304B)
+S1-A1	CC120	Application of Information & Communication Technologies	A1	T2					8:00-9:15(SST1-304B)		9:30-10:45(SST1-304B)
+S1-A1	CC120L	Application of Information & Communication Technologies Lab	A1	T3					11:00-1:30(SST1-602)
+S1-A1	NS125	Applied Physics	A1					9:30-10:45(SST2-505)			12:30-1:45(SST2-605)
+S1-A1	NS125L	Applied Physics Lab	A1-A							2:00-4:30(STD-609)
+S1-A1	NS125L	Applied Physics Lab	A1-B							2:00-4:30(STD-609)
+S1-A1	MA107	Calculus and Analytical Geometry (Calculus-I)	C5					11:00-12:15			11:00-12:15
+S1-A1	EN110	English I	C11					8:00-9:15			8:00-9:15
+S1-A1	POL121	Pakistan: Ideology and Constitution, and society	C5				9:30-10:45			9:30-10:45
+S1-A2	CC141	Discrete Structures	A2	T4			12:30-1:45(SST1-304B)			11:00-12:15(SST1-306A)
+S1-A2	CC120	Application of Information & Communication Technologies	A2	T2				12:30-1:45(SST1-304B)		2:00-3:15(SST1-304B)
+S1-A2	CC120L	Application of Information & Communication Technologies Lab	A2	T5					8:00-10:30(SST1-602)
+S1-A2	NS125	Applied Physics	A2					2:00-3:15(SST2-505)			12:30-1:45(SST2-505)
+S1-A2	NS125L	Applied Physics Lab	A2-A						11:00-1:30(STD-609)
+S1-A2	NS125L	Applied Physics Lab	A2-B						11:00-1:30(STD-609)
+S1-A2	MA107	Calculus and Analytical Geometry (Calculus-I)	C5					11:00-12:15			11:00-12:15
+S1-A2	EN110	English I	C12					9:30-10:45			9:30-10:45
+S1-A2	POL121	Pakistan: Ideology and Constitution, and society	C5				9:30-10:45			9:30-10:45
+S1-A3	CC141	Discrete Structures	A3	T4		2:00-3:15(SST2-505)			2:00-3:15(SST2-505)
+S1-A3	CC120	Application of Information & Communication Technologies	A3				9:30-10:45(SST1-304B)			9:30-10:45(SST1-304B)
+S1-A3	CC120L	Application of Information & Communication Technologies Lab	A3	T5				8:00-10:30(SST2-502)
+S1-A3	NS125	Applied Physics	A3					11:00-12:15(SST2-605)		11:00-12:15(SST2-605)
+S1-A3	NS125L	Applied Physics Lab	A3-A				11:00-1:30(STD-609)
+S1-A3	NS125L	Applied Physics Lab	A3-B				11:00-1:30(STD-609)
+S1-A3	MA107	Calculus and Analytical Geometry (Calculus-I)	C6				8:00-9:15			8:00-9:15
+S1-A3	EN110	English I	C13			3:30-4:45			3:30-4:45
+S1-A3	POL121	Pakistan: Ideology and Constitution, and society	C6			5:00-6:15			5:00-6:15
+Bridge	MA050	Algebra and Trigonometry	A1					2:00-3:15(SST2-1101)			2:00-3:15(SST2-1101)
+S2-A1	ISL112	Islamic thought and perspective	C19					11:00-12:15			11:00-12:15
+S2-A1	EN123	English II (Communication & Presentation Skills)	C28				5:00-6:15			5:00-6:15
+S2-A1	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C7					9:30-10:45			9:30-10:45
+S2-A1	CC111	Programming Fundamentals	A1	T6			12:30-1:45(SST2-1001)			2:00-3:15(SST2-1001)
+S2-A1	CC111L	Programming Fundamentals Lab	A1	T7						11:00-1:30(SST2-502)
+S2-A1	CC121	Digital Logic Design	A1	T8			9:30-10:45(SST1-306A)		9:30-10:45(SST1-306A)
+S2-A1	CC121L	Digital Logic Design Lab	A1	T9					11:00-1:30(SST1-402)
+S2-A1	SD221	University Elective 1 (Life and Learning)	C7					3:30-4:45			3:30-4:45
+S2-A2	ISL112	Islamic thought and perspective	C19					11:00-12:15			11:00-12:15
+S2-A2	EN123	English II (Communication & Presentation Skills)	C29					2:00-3:15			2:00-3:15
+S2-A2	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C7					9:30-10:45			9:30-10:45
+S2-A2	CC111	Programming Fundamentals	A2	T6		2:00-3:15(SST2-1001)			2:00-3:15(SST2-1001)
+S2-A2	CC111L	Programming Fundamentals Lab	A2	T10		11:00-1:30(SST2-502)
+S2-A2	CC121	Digital Logic Design	A2	T8			11:00-12:15(SST1-405)		11:00-12:15(SST1-405)
+S2-A2	CC121L	Digital Logic Design Lab	A2	T9			11:00-1:30(SST1-402)
+S2-A2	SD221	University Elective 1 (Life and Learning)	C7					3:30-4:45			3:30-4:45
+S2-A3	ISL112	Islamic thought and perspective	C20			5:00-6:15			5:00-6:15
+S2-A3	EN123	English II (Communication & Presentation Skills)	C30				5:00-6:15			5:00-6:15
+S2-A3	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C8			2:00-3:15			2:00-3:15
+S2-A3	CC111	Programming Fundamentals	A3	T6			2:00-3:15(SST2-1001)			11:00-12:15(SST2-1001)
+S2-A3	CC111L	Programming Fundamentals Lab	A3	T11				11:00-1:30(SST2-502)
+S2-A3	CC121	Digital Logic Design	A3
+S2-A3	CC121L	Digital Logic Design Lab	A3	T9				8:00-10:30(SST1-402)
+S2-A3	SD221	University Elective 1 (Life and Learning)	C8			11:00-12:15			11:00-12:15
+S2-A4	ISL112	Islamic thought and perspective	C20			5:00-6:15			5:00-6:15
+S2-A4	EN123	English II (Communication & Presentation Skills)	C31				2:00-3:15			2:00-3:15
+S2-A4	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C8			2:00-3:15			2:00-3:15
+S2-A4	CC111	Programming Fundamentals	A4	T12			3:30-4:45(SST2-505)			3:30-4:45(SST2-505)
+S2-A4	CC111L	Programming Fundamentals Lab	A4	T11				2:00-4:30(SST1-402)
+S2-A4	CC121	Digital Logic Design	A4	T13			12:30-1:45(SST2-505)	12:30-1:45(SST2-505)
+S2-A4	CC121L	Digital Logic Design Lab	A4	T9						11:00-1:30(SST2-802)
+S2-A4	SD221	University Elective 1 (Life and Learning)	C8			11:00-12:15			11:00-12:15
+S2-A5	ISL112	Islamic thought and perspective	C21				3:30-4:45			3:30-4:45
+S2-A5	EN123	English II (Communication & Presentation Skills)	C32					3:30-4:45			3:30-4:45
+S2-A5	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C9					2:00-3:15			2:00-3:15
+S2-A5	CC111	Programming Fundamentals	A5	T12			5:00-6:15(SST2-505)			5:00-6:15(SST2-505)
+S2-A5	CC111L	Programming Fundamentals Lab	A5	T11					2:00-4:30(SST2-502)
+S2-A5	CC121	Digital Logic Design	A5	T13			2:00-3:15(SST2-505)		12:30-1:45(SST2-505)
+S2-A5	CC121L	Digital Logic Design Lab	A5	T9					8:00-10:30(SST2-802)
+S2-A5	SD221	University Elective 1 (Life and Learning)	C9					12:30-1:45			12:30-1:45
+S2-A6	ISL112	Islamic thought and perspective	C21				3:30-4:45			3:30-4:45
+S2-A6	EN123	English II (Communication & Presentation Skills)	C33				5:00-6:15			5:00-6:15
+S2-A6	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C9					2:00-3:15			2:00-3:15
+S2-A6	CC111	Programming Fundamentals	A6	T12				11:00-12:15(SST2-505)			11:00-12:15(SST2-505)
+S2-A6	CC111L	Programming Fundamentals Lab	A6	T11				8:00-10:30(SST2-802)
+S2-A6	CC121	Digital Logic Design	A6	T13					11:00-12:15(SST2-505)	2:00-3:15(SST2-505)
+S2-A6	CC121L	Digital Logic Design Lab	A6	T14					8:00-10:30(SST1-402)
+S2-A6	SD221	University Elective 1 (Life and Learning)	C9					12:30-1:45			12:30-1:45
+S2-A7	ISL112	Islamic thought and perspective	C22				12:30-1:45			5:00-6:15
+S2-A7	EN123	English II (Communication & Presentation Skills)	C34			3:30-4:45			3:30-4:45
+S2-A7	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C10			2:00-3:15			2:00-3:15
+S2-A7	CC111	Programming Fundamentals	A7	T15				3:30-4:45(SST1-306B)		3:30-4:45(SST1-306B)
+S2-A7	CC111L	Programming Fundamentals Lab	A7	T11			2:00-4:30(SST1-302)
+S2-A7	CC121	Digital Logic Design	A7	T16			11:00-12:15(SST1-306B)			11:00-12:15(SST1-306B)
+S2-A7	CC121L	Digital Logic Design Lab	A7	T3				5:00-7:30(SST1-402)
+S2-A7	SD221	University Elective 1 (Life and Learning)	C10			5:00-6:15			5:00-6:15
+S2-A8	ISL112	Islamic thought and perspective	C22				12:30-1:45			5:00-6:15
+S2-A8	EN123	English II (Communication & Presentation Skills)	C35			5:00-6:15			5:00-6:15
+S2-A8	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C10			2:00-3:15			2:00-3:15
+S2-A8	CC111	Programming Fundamentals	A8	T15				5:00-6:15(SST2-605)		2:00-3:15(SST2-605)
+S2-A8	CC111L	Programming Fundamentals Lab	A8	T17				11:00-1:30(SST2-802)
+S2-A8	CC121	Digital Logic Design	A8	T16				2:00-3:15(SST2-605)		3:30-4:45(SST2-605)
+S2-A8	CC121L	Digital Logic Design Lab	A8	T3			5:00-7:30(SST1-302)
+S2-A8	SD221	University Elective 1 (Life and Learning)	C12			12:30-1:45			12:30-1:45
+S2-A9	ISL112	Islamic thought and perspective	C23				3:30-4:45			3:30-4:45
+S2-A9	EN123	English II (Communication & Presentation Skills)	C36			11:00-12:15			11:00-12:15
+S2-A9	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C11			12:30-1:45			12:30-1:45
+S2-A9	CC111	Programming Fundamentals	A9	T15				12:30-1:45(SST2-605)		5:00-6:15(SST2-605)
+S2-A9	CC111L	Programming Fundamentals Lab	A9	T17				5:00-7:30(SST2-602)
+S2-A9	CC121	Digital Logic Design	A9	T8			2:00-3:15(SST1-405)	9:30-10:45(SST1-405)
+S2-A9	CC121L	Digital Logic Design Lab	A9	T3				2:00-4:30(SST2-802)
+S2-A9	SD221	University Elective 1 (Life and Learning)	C11			2:00-3:15			2:00-3:15
+S2-A10	ISL112	Islamic thought and perspective	C23				3:30-4:45			3:30-4:45
+S2-A10	EN123	English II (Communication & Presentation Skills)	C37				5:00-6:15			5:00-6:15
+S2-A10	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C11			12:30-1:45			12:30-1:45
+S2-A10	CC111	Programming Fundamentals	A10	T18				2:00-3:15(SST1-306B)		2:00-3:15(SST1-306B)
+S2-A10	CC111L	Programming Fundamentals Lab	A10	T17					5:00-7:30(SST1-602)
+S2-A10	CC121	Digital Logic Design	A10	T16			2:00-3:15(SST2-605)		11:00-12:15(SST2-605)
+S2-A10	CC121L	Digital Logic Design Lab	A10	T3		8:00-10:30(SST2-502)
+S2-A10	SD221	University Elective 1 (Life and Learning)	C11			2:00-3:15			2:00-3:15
+S2-A11	ISL112	Islamic thought and perspective	C24				11:00-12:15			11:00-12:15
+S2-A11	EN123	English II (Communication & Presentation Skills)	C38			2:00-3:15			2:00-3:15
+S2-A11	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C12			3:30-4:45			3:30-4:45
+S2-A11	CC111	Programming Fundamentals	A11	T19				11:00-12:15(SST2-1001)		2:00-3:15(SST2-1005)
+S2-A11	CC111L	Programming Fundamentals Lab	A11	T10			8:00-10:30(SST2-502)
+S2-A11	CC121	Digital Logic Design	A11					8:00-9:15(SST2-1001)		8:00-9:15(SST2-1001)
+S2-A11	CC121L	Digital Logic Design Lab	A11	T20		11:00-1:30(SST1-402)
+S2-A11	SD221	University Elective 1 (Life and Learning)	C10			5:00-6:15			5:00-6:15
+S2-A12	ISL112	Islamic thought and perspective	C25					12:30-1:45			12:30-1:45
+S2-A12	EN123	English II (Communication & Presentation Skills)	C39					8:00-9:15			8:00-9:15
+S2-A12	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C12			3:30-4:45			3:30-4:45
+S2-A12	CC111	Programming Fundamentals	A12	T19			11:00-12:15(SST2-1001)		11:00-12:15(SST2-1001)
+S2-A12	CC111L	Programming Fundamentals Lab	A12	T17		8:00-10:30(SST1-302)
+S2-A12	CC121	Digital Logic Design	A12				8:00-9:15(SST2-1001)				9:30-10:45(SST2-1001)
+S2-A12	CC121L	Digital Logic Design Lab	A12	T20					8:00-10:30(SST1-302)
+S2-A12	SD221	University Elective 1 (Life and Learning)	C12			12:30-1:45			12:30-1:45
+S2-A13	ISL112	Islamic thought and perspective	C24				11:00-12:15			11:00-12:15
+S2-A13	EN123	English II (Communication & Presentation Skills)	C40					3:30-4:45			3:30-4:45
+S2-A13	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C13					11:00-12:15			11:00-12:15
+S2-A13	CC111	Programming Fundamentals	A13	T21			8:00-9:15(SST2-505)			3:30-4:45(SST2-1001)
+S2-A13	CC111L	Programming Fundamentals Lab	A13	T22					11:00-1:30(SST1-302)
+S2-A13	CC121	Digital Logic Design	A13						8:00-9:15(SST2-505)		8:00-9:15(SST2-505)
+S2-A13	CC121L	Digital Logic Design Lab	A13	T20				8:00-10:30(SST1-302)
+S2-A13	SD221	University Elective 1 (Life and Learning)	C13				12:30-1:45			5:00-6:15
+S2-A14	ISL112	Islamic thought and perspective	C25					12:30-1:45			12:30-1:45
+S2-A14	EN123	English II (Communication & Presentation Skills)	C41				3:30-4:45			3:30-4:45
+S2-A14	MA102	Multivariable Calculus-AI supporting 1 (Calculus-II)	C13					11:00-12:15			11:00-12:15
+S2-A14	CC111	Programming Fundamentals	A14	T21				8:00-9:15(SST2-505)			8:00-9:15(SST2-605)
+S2-A14	CC111L	Programming Fundamentals Lab	A14	T22						11:00-1:30(SST1-302)
+S2-A14	CC121	Digital Logic Design	A14				5:00-6:15(SST1-306B)		5:00-6:15(SST2-1006)
+S2-A14	CC121L	Digital Logic Design Lab	A14	T20					2:00-4:30(SST1-402)
+S2-A14	SD221	University Elective 1 (Life and Learning)	C13				12:30-1:45			5:00-6:15
+Bridge	MA099	Pre calculus	A1					5:00-6:15(SST2-1006)			5:00-6:15(SST2-1006)
+Bridge	MA099	Pre calculus	A2				3:30-4:45(SST2-1006)		3:30-4:45(SST2-1101)
+S3-A1	CC213	Data Structures	A1	T23		9:30-10:45(SST2-605)
+S3-A1	CC213L	Data Structures Lab	A1	T22				2:00-4:30(SST2-502)
+S3-A1	CC281	Software Engineering	A1	T24			9:30-10:45(SST2-701)			9:30-10:45(SST2-701)
+S3-A1	MA150	Probability & Statistics (AI Supporting 3)	A1					5:00-6:15(SST2-505)		8:00-9:15(SST2-505)
+S3-A1	MA210	Linear Algebra (AI Supporting 2)	A1				8:00-9:15(SST2-1005)		9:30-10:45(SST2-1001)
+S3-A1	CC222	Computer Organization & Assembly Language	A1			8:00-9:15(SST2-505)			8:00-9:15(SST2-605)
+S3-A1	CC222L	Computer Organization & Assembly Language Lab	A1	T7			11:00-1:30(SST2-802)
+S3-A1	SD210	Civics and Community Engagement	A1							11:00-12:15(SST2-1005)
+S3-A2	CC213	Data Structures	A2	T23				9:30-10:45(SST2-1005)		9:30-10:45(SST2-1005)
+S3-A2	CC213L	Data Structures Lab	A2	T22		11:00-1:30(SST1-302)
+S3-A2	CC281	Software Engineering	A2	T24				11:00-12:15(SST2-1005)		11:00-12:15(SST2-1006)
+S3-A2	MA150	Probability & Statistics (AI Supporting 3)	A2			9:30-10:45(SST2-1005)
+S3-A2	MA210	Linear Algebra (AI Supporting 2)	A2				11:00-12:15(SST2-1005)		11:00-12:15(SST2-1005)
+S3-A2	CC222	Computer Organization & Assembly Language	A2			8:00-9:15(SST2-1005)			8:00-9:15(SST2-1005)
+S3-A2	CC222L	Computer Organization & Assembly Language Lab	A2	T7			8:00-10:30(SST2-802)
+S3-A2	SD210	Civics and Community Engagement	A2					8:00-9:15(SST2-1005)
+S4-A1	CC251	Computer Networks	A1					5:00-6:15(SST2-1001)			5:00-6:15(SST2-1001)
+S4-A1	CC251L	Computer Networks Lab	A1	T25			8:00-10:30(SST1-302)
+S4-A1	CC230	Database Systems	A1	T26			11:00-12:15(SST1-701)
+S4-A1	CC230	Database Systems Lab	A1	T27				11:00-1:30(SST1-302)
+S4-A1	AI271	Programming for AI	A1	T28			12:30-1:45(SST1-306A)			8:00-9:15(SST2-1005)
+S4-A1	AI271L	Programming for AI Lab	A1	T5					5:00-7:30(SST2-802)
+S4-A1	HU201	Professional Practices	A1						3:30-4:45(SST2-1006)		2:00-3:15(SST2-1006)
+S4-A1		Technical Elective 1
+S4-A1	SD222	University Elective1 (Foriegn Language)	C18					3:30-4:45			3:30-4:45
+S4-A2	CC251	Computer Networks	A2	T29		12:30-1:45(SST2-505)	12:30-1:45(SST2-605)
+S4-A2	CC251L	Computer Networks Lab	A2	T5				5:00-7:30(SST2-802)
+S4-A2	CC230	Database Systems	A2	T26			9:30-10:45(SST2-1001)			2:00-3:15(SST2-1006)
+S4-A2	CC230	Database Systems Lab	A2	T27				2:00-4:30(SST1-302)
+S4-A2	AI271	Programming for AI	A2	T28			8:00-9:15(SST1-306B)		9:30-10:45(SST2-1006)
+S4-A2	AI271L	Programming for AI Lab	A2	T5						5:00-7:30(SST2-502)
+S4-A2	HU201	Professional Practices				11:00-12:15(SST2-1001)			12:30-1:45(SST2-1001)
+S4-A2		Technical Elective 1
+S4-A2	SD222	University Elective1 (Foriegn Language)	C19			8:00-9:15			8:00-9:15
+S4-A3	CC251	Computer Networks	A3	T29	SST2-505		11:00-12:15(SST2-505)	12:30-1:45(SST2-1001)
+S4-A3	CC251L	Computer Networks Lab	A3	T30		2:00-4:30(SST2-502)
+S4-A3	CC230	Database Systems	A3	T31				11:00-12:15(SST1-306A)		2:00-3:15(SST1-306A)
+S4-A3	CC230L	Database Systems Lab	A3	T27		11:00-1:30(SST2-802)
+S4-A3	AI271	Programming for AI	A3	T32				2:00-3:15(SST2-1001)		3:30-4:45(SST1-701)
+S4-A3	AI271L	Programming for AI Lab	A3	T33					11:00-1:30(SST2-502)
+S4-A3	HU201	Professional Practices					8:00-9:15(SST1-701)		8:00-9:15(SST2-1001)
+S4-A3		Technical Elective 1
+S4-A3	SD222	University Elective1 (Foriegn Language)	C20				12:30-1:45			5:00-6:15
+S4-A4	CC251	Computer Networks	A4	T34			9:30-10:45(SST2-1005)		11:00-12:15(SST2-306B)
+S4-A4	CC251L	Computer Networks Lab	A4	T5			2:00-4:30(SST2-502)
+S4-A4	CC230	Database Systems	A4	T35			12:30-1:45(SST2-1005)			2:00-3:15(SST2-1101)
+S4-A4	CC230L	Database Systems Lab	A4	T36						8:00-10:30(SST2-502)
+S4-A4	AI271	Programming for AI	A4	T37		12:30-1:45(SST2-1001)			8:00-9:15(SST1-306B)
+S4-A4	AI271L	Programming for AI Lab	A4	T33							11:00-1:30(SST1-602)
+S4-A4	HU201	Professional Practices		T38			11:00-12:15(SST2-605)			11:00-12:15(SST1-701)
+S4-A4		Technical Elective 1
+S4-A4	SD222	University Elective1 (Foriegn Language)	C21			9:30-10:45			9:30-10:45
+S4-A5	CC251	Computer Networks	A5	T34			12:30-1:45(SST1-306B)			9:30-10:45(SST1-306B)
+S4-A5	CC251L	Computer Networks Lab	A5	T36					2:00-4:30(SST1-302)
+S4-A5	CC230	Database Systems	A5	T35				2:00-3:15(SST2-1005)			2:00-3:15(SST2-1005)
+S4-A5	CC230L	Database Systems Lab	A5	T39						2:00-4:30(SST1-302)
+S4-A5	AI271	Programming for AI	A5	T37			8:00-9:15(SST1-304B)			11:00-12:15(SST2-1101)
+S4-A5	AI271L	Programming for AI Lab	A5	T33				5:00-7:30(SST1-302)
+S4-A5	HU201	Professional Practices		T38			2:00-3:15(SST2-306B)		5:00-6:15(SST2-605)
+S4-A5		Technical Elective 1
+S4-A5	SD222	University Elective1 (Foriegn Language)	C22					3:30-4:45			3:30-4:45
+S4-A6	CC251	Computer Networks	A6	T34				9:30-10:45(SST2-605)		8:00-9:15(SST1-701)
+S4-A6	CC251L	Computer Networks Lab	A6	T30			11:00-1:30(SST1-302)
+S4-A6	CC230	Database Systems	A6	T35				11:00-12:15(SST1-306B)			9:30-10:45(SST2-505)
+S4-A6	CC230L	Database Systems Lab	A6	T39					8:00-10:30(SST2-502)
+S4-A6	AI271	Programming for AI	A6	T37			12:30-1:45(SST1-306A)			9:30-10:45(SST2-605)
+S4-A6	AI271L	Programming for AI Lab	A6	T40					11:00-1:30(SST2-802)
+S4-A6	HU201	Professional Practices					8:00-9:15(SST2-1006)		2:00-3:15(SST1-306B)
+S4-A6		Technical Elective 1
+S4-A6	SD222	University Elective1 (Foriegn Language)	C23					8:00-9:15			8:00-9:15
+S4-A7	CC251	Computer Networks	A7	T41				3:30-4:45(SST2-1005)		5:00-6:15(SST2-1005)
+S4-A7	CC251L	Computer Networks Lab	A7	T30				11:00-1:30(SST1-606)
+S4-A7	CC230	Database Systems	A7	T26			2:00-3:15(SST1-701)			3:30-4:45(SST1-306A)
+S4-A7	CC230L	Database Systems Lab	A7	T39					2:00-4:30(SST2-802)
+S4-A7	AI271	Programming for AI	A7	T28				8:00-9:15(SST2-605)			11:00-12:15(SST2-605)
+S4-A7	AI271L	Programming for AI Lab	A7	T33							2:00-4:30(SST1-606)
+S4-A7	HU201	Professional Practices					5:00-6:15(SST2-1001)		5:00-6:15(SST2-1001)
+S4-A7		Technical Elective 1
+S4-A7	SD222	University Elective1 (Foriegn Language)	C24					9:30-10:45			9:30-10:45
+S4-A8	CC251	Computer Networks	A8	T41		3:30-4:45(SST2-1005)		9:30-10:45(SST1-306B)
+S4-A8	CC251L	Computer Networks Lab	A8	T30						11:00-1:30(SST1-606)
+S4-A8	CC230	Database Systems	A8	T31			3:30-4:45(SST1-306B)	12:30-1:45(SST1-306B)
+S4-A8	CC230L	Database Systems Lab	A8	T39		11:00-1:30(SST1-606)
+S4-A8	AI271	Programming for AI	A8	T32		5:00-6:15(SST2-505)				5:00-6:15(SST2-1001)
+S4-A8	AI271L	Programming for AI Lab	A8	T33							8:00-10:30(SST2-802)
+S4-A8	HU201	Professional Practices					5:00-6:15(SST2-1005)				12:30-1:45(SST1-701)
+S4-A8		Technical Elective 1
+S4-A8	SD222	University Elective1 (Foriegn Language)	C25					11:00-12:15			11:00-12:15
+S4-A9	CC251	Computer Networks	A9	T41			3:30-4:45(SST1-701)		3:30-4:45(SST2-1005)
+S4-A9	CC251L	Computer Networks Lab	A9	T30					11:00-1:30(SST1-606)
+S4-A9	CC230	Database Systems	A9	T31		11:00-12:15(SST1-306B)		9:30-10:45(SST2-1001)
+S4-A9	CC230L	Database Systems Lab	A9	T39			5:00-7:30(SST2-802)
+S4-A9	AI271	Programming for AI	A9	T32				11:00-12:15(SST2-1006)			11:00-12:15(SST2-1006)
+S4-A9	AI271L	Programming for AI Lab	A9	T40							2:00-4:30(SST2-802)
+S4-A9	HU201	Professional Practices						8:00-9:15(SST2-1006)			8:00-9:15(SST2-1006)
+S4-A9		Technical Elective 1
+S4-A9	SD222	University Elective1 (Foriegn Language)	C26			8:00-9:15			8:00-9:15
+S5-A1	CC323	Operating System	A1			8:00-9:15(SST2-605)			8:00-9:15(SST2-1006)
+S5-A1	CC323L	Operating System Lab	A1	T27		2:00-4:30(SST1-606)
+S5-A1	CC371	Artificial Intelligence	A1	T42			2:00-3:15(SST1-306A)	3:30-4:45(SST2-505)
+S5-A1	CC342	Analysis of Algorithms	A1	T43			11:00-12:15(SST2-1006)		11:00-12:15(SST2-1006)
+S5-A1	AI372	Machine Learning	A1	T44	SST1-306A	9:30-10:45(SST1-306A)			9:30-10:45(SST2-1005)
+S5-A1	AI372L	Machine Learning Lab	A1	T45							5:00-7:30(SST2-802)
+S5-A1	SD100	English Immersion
+S5-A1	MG224	Innovation and entrepreneurship	C5					2:00-3:15			2:00-3:15
+S5-A1		Technical Elective2
+S5-A2	CC323	Operating System	A2			8:00-9:15(SST2-1006)				8:00-9:15(SST2-1006)
+S5-A2	CC323L	Operating System Lab	A2	T27					2:00-4:30(SST1-602)
+S5-A2	CC371	Artificial Intelligence	A2	T42		9:30-10:45(SST2-505)			9:30-10:45(SST2-505)
+S5-A2	CC342	Analysis of Algorithms	A2								11:00-1:30(SST2-502)
+S5-A2	AI372	Machine Learning	A2	T29	SST2-505	11:00-12:15(SST2-505)		11:00-12:15(SST1-701)
+S5-A2	AI372L	Machine Learning Lab	A2	T45						2:00-4:30(SST2-802)
+S5-A2	SD100	English Immersion
+S5-A2	MG224	Innovation and entrepreneurship	C5					2:00-3:15			2:00-3:15
+S5-A2		Technical Elective2
+S6-A1		Technical Elective 3
+S6-A1	CC361	Information Security	A1	T46				9:30-10:45(SST2-1006)	11:00-12:15(SST1-306A)
+S6-A1	SD102	21st Century	A1
+S6-A1	AI374	Knowledge Representation & Reasoning	A1	T47			2:00-3:15(SST1-304B)			5:00-6:15(SST1-304B)
+S6-A1	AI473	Artificial Neural Networks & Deep Learning	A1	T48			11:00-1:30(SST1-602)
+S6-A1	AI473L	Artificial Neural Networks & Deep Learning Lab	A1	T40						11:00-1:30(SST1-602)
+S6-A1		Technical Elective 4
+S6-A1	EN220	Technical & Business Writing- AI Supporting 4	C35					12:30-1:45			12:30-1:45
+S6-A2		Technical Elective 3
+S6-A2	CC361	Information Security	A2	T46			2:00-3:15(SST2-1101)			8:00-9:15(SST1-306B)
+S6-A2	SD102	21st Century	A2
+S6-A2	AI374	Knowledge Representation & Reasoning	A2	T47			3:30-4:45(SST2-1101)		5:00-6:15(SST2-505)
+S6-A2	AI473	Artificial Neural Networks & Deep Learning	A2	T49				12:30-1:45(SST2-1101)		9:30-10:45(SST2-1101)
+S6-A2	AI473L	Artificial Neural Networks & Deep Learning Lab	A2	T40					2:00-4:30(SST1-606)
+S6-A2		Technical Elective 4
+S6-A2	EN220	Technical & Business Writing- AI Supporting 4	C36					11:00-12:15			11:00-12:15
+S6-A3		Technical Elective 3
+S6-A3	CC361	Information Security	A3	T50				5:00-6:15(SST1-304B)			11:00-12:15(SST2-1001)
+S6-A3	SD102	21st Century	A3
+S6-A3	AI374	Knowledge Representation & Reasoning	A3	T47		3:30-4:45(SST1-306A)			3:30-4:45(SST1-306A)
+S6-A3	AI473	Artificial Neural Networks & Deep Learning	A3	T51						9:30-10:45(SST2-1006)	9:30-10:45(SST2-1005)
+S6-A3	AI473L	Artificial Neural Networks & Deep Learning Lab	A3	T45							2:00-4:30(SST2-502)
+S6-A3		Technical Elective 4
+S6-A3	EN220	Technical & Business Writing- AI Supporting 4	C37			9:30-10:45			9:30-10:45
+S6-A4		Technical Elective 3
+S6-A4	CC361	Information Security	A4	T50			9:30-10:45(SST2-1006)			9:30-10:45(SST2-505)
+S6-A4	SD102	21st Century	A4
+S6-A4	AI374	Knowledge Representation & Reasoning	A4	T52		2:00-3:15(SST2-1006)			12:30-1:45(SST1-304B)
+S6-A4	AI473	Artificial Neural Networks & Deep Learning	A4	T51						8:00-9:15(SST1-306A)	12:30-1:45(SST1-304B)
+S6-A4	AI473L	Artificial Neural Networks & Deep Learning Lab	A4	T40			11:00-1:30(SST1-606)
+S6-A4		Technical Elective 4
+S6-A4	EN220	Technical & Business Writing- AI Supporting 4	C38			11:00-12:15			11:00-12:15
+S6-A5		Technical Elective 3
+S6-A5	CC361	Information Security	A5								8:00-10:30(SST1-606)
+S6-A5	SD102	21st Century	A5
+S6-A5	AI374	Knowledge Representation & Reasoning	A5	T52			3:30-4:45(SST1-306A)		2:00-3:15(SST1-306A)
+S6-A5	AI473	Artificial Neural Networks & Deep Learning	A5	T48		2:00-3:15(SST1-306A)			9:30-10:45(SST2-605)
+S6-A5	AI473L	Artificial Neural Networks & Deep Learning Lab	A5	T45						8:00-10:30(SST1-606)
+S6-A5		Technical Elective 4
+S6-A5	EN220	Technical & Business Writing- AI Supporting 4	C39			12:30-1:45			12:30-1:45
+S6-A6		Technical Elective 3
+S6-A6	CC361	Information Security	A6				5:00-6:15(SST1-306A)			5:00-6:15(SST1-306A)
+S6-A6	SD102	21st Century	A6
+S6-A6	AI374	Knowledge Representation & Reasoning	A6	T52		12:30-1:45(SST1-304B)		11:00-12:15(SST2-1101)
+S6-A6	AI473	Artificial Neural Networks & Deep Learning	A6	T49		2:00-3:15(SST1-304B)			11:00-12:15(SST1-701)
+S6-A6	AI473L	Artificial Neural Networks & Deep Learning Lab	A6	T45				2:00-4:30(SST1-606)
+S6-A6		Technical Elective 4
+S6-A6	EN220	Technical & Business Writing- AI Supporting 4	C40				2:00-3:15			2:00-3:15
+S7-A1	CC4981	Capstone Project Part- I	A1
+S7-A1	EN220	Research Paper Wrting and Presentation	C41					12:30-1:45			12:30-1:45
+S7-A1	ISL101	Islamic Studies	C30					9:30-10:45			9:30-10:45
+S7-A1	SD100	English Immersion	A1
+S7-A1		AI Elective-2
+S7-A1		AI Elective-3
+S8-A1	CC4991	Capstone Project Part- II	A1
+S8-A1	HU4092	Professional Practices	A1	T53		11:00-12:15(SST2-1005)			3:30-4:45(SST2-605)
+S8-A1	PSY-110	University Elective-3 (Psychology of mind and Behaviour)	C4				3:30-4:45			3:30-4:45
+S8-A1	MG120	University Elective-4 (Principle of Management)	C7				2:00-3:15			2:00-3:15
+S8-A1		AI Elective-4
+S8-A1	Sd102	21ST Century Skills	A1
+S8-A2	CC4991	Capstone Project Part- II	A2
+S8-A2	HU4092	Professional Practices	A2	T53		12:30-1:45(SST2-1005)			2:00-3:15(SST2-1005)
+S8-A2	PSY-110	University Elective-3 (Psychology of mind and Behaviour)	C4				3:30-4:45			3:30-4:45
+S8-A2	MG120	University Elective-4 (Principle of Management)	C7				2:00-3:15			2:00-3:15
+S8-A2		AI Elective-4
+S8-A2	Sd102	21ST Century Skills	A2
+Elective		Software Construction(4th sem) F2024	A1				5:00-7:30(SST1-606)
+Elective		Web Technologies (4th sem) F2024	A1	T54		8:00-9:15(SST1-606)				2:00-3:15(SST1-602)
+Elective		Web Technologies (4th sem) F2024	A2	T54			11:00-12:15(SST2-502)			3:30-4:45(SST1-602)
+Elective		Mobile Applications (4th sem) F2024	A1	T18			8:00-9:15(SST1-606)		5:00-6:15(SST1-602)
+Elective		Mobile Applications (4th sem) F2024	A2	T18						8:00-10:30(SST1-602)
+Elective		Introduction to Robotics (4th sem) F2024	A1					11:00-1:30(SST1-405)
+Elective		IoT(5th Sem) S2024376	A1								8:00-10:30(SST1-602)
+Elective		IoT(5th Sem) S2024376	A2			5:00-7:30(SST1-302)
+Elective		Data Visulaization(6th Sem) F2023376	A1			2:00-3:15(SST2-605)			5:00-6:15(SST1-701)
+Elective		Data Visulaization(6th Sem) F2023376	A2				5:00-6:15(SST1-701)			5:00-6:15(SST1-306B)
+Elective		Data Visualization(7th Sem) S2023376	A3								5:00-7:30(SST1-302)
+Elective		Data Warehouse(6th Sem) F2023376	A1	T55		3:30-4:45(SST1-304B)			3:30-4:45(SST1-306B)
+Elective		Data Warehouse(6th Sem) F2023376	A2	T55				11:00-1:45(SST1-701)
+Elective		Big Data(6th Sem) F2023376	A1	T56		2:00-3:15(SST1-701)			12:30-1:45(SST1-701)
+Elective		Big Data(6th Sem) F2023376	A2	T56				12:30-3:15(SST2-1006)		8:00-9:15(SST2-1101)
+Elective		Big Data(7th Sem) S2023376	A3	T1		2:00-3:15(SST1-306B)			3:30-4:45(SST2-505)
+Elective		Data Mining (8th Sem) F2022376	A1	T57		11:00-12:15(SST2-605)			2:00-3:15(SST1-701)
+Elective		Data Mining (8th Sem) F2022376	A2	T57		9:30-10:45(SST2-1001)		11:00-12:15(SST1-304B)
+DS	CC141	External	D1	T50			8:00-9:15(SST2-605)			8:00-9:15(SST2-605)
+DS	CC120	External	D1	T2			11:00-12:15(SST1-306A)			9:30-10:45(SST1-306A)
+DS	CC120L	External	D1	T5				2:00-4:30(SST1-602)
+DS	NS125	External	D1				9:30-10:45(SST2-505)			11:00-12:15(SST2-505)
+DS	NS125L	External	D1-A					11:00-1:30(STD-609)
+DS	NS125L	External	D1-B					11:00-1:30(STD-609)
+DS	EN110	External	C4			8:00-9:15			8:00-9:15
+DS	MA107	External	C1			11:00-12:15			11:00-12:15
+DS	CC141	External	C1			9:30-10:45			9:30-10:45
+DS	MA050	External	D1			12:30-1:45(SST1-306A)			2:00-3:15(SST2-304B)
+DS	ISL112	External	C17					3:30-4:45			3:30-4:45
+DS	EN123	External	C18					2:00-3:15			2:00-3:15
+DS	MA102	External	C1				11:00-12:15			11:00-12:15
+DS	CC111	External	D1	T58	SST1-701		12:30-1:45(SST1-701)		9:30-10:45(SST1-701)
+DS	CC111L	External	D1	T7						2:00-4:30(SST1-402)
+DS	CC121	External	D1				8:00-9:15(SST2-1101)				8:00-9:15(SST2-1005)
+DS	CC121L	External	D1	T20				11:00-1:30(SST1-402)
+DS	SD222	External	C1				9:30-10:45			9:30-10:45
+DS	ISL112	External	C17					3:30-4:45			3:30-4:45
+DS	EN123	External	C19					5:00-6:15			5:00-6:15
+DS	MA102	External	C1				11:00-12:15			11:00-12:15
+DS	CC111	External	D2	T58			3:30-4:45(SST1-304B)	2:00-3:15(SST1-304B)
+DS	CC111L	External	D2	T17		2:00-4:30(SST1-302)
+DS	CC121	External	D2			5:00-6:15(SST2-1001)					9:30-10:45(SST2-1006)
+DS	CC121L	External	D2							8:00-10:30(SST2-802)
+DS	SD222	External	C2					11:00-12:15			11:00-12:15
+DS	ISL112	External	C18				11:00-12:15			11:00-12:15
+DS	EN123	External	C20					12:30-1:45			12:30-1:45
+DS	MA102	External	C2				9:30-10:45			9:30-10:45
+DS	CC111	External	D3	T58				3:30-4:45(SST1-304B)	12:30-1:45(SST2-605)
+DS	CC111L	External	D3	T25				5:00-7:30(SST2-502)
+DS	CC121	External	D3						9:30-10:45(SST2-1101)		8:00-9:15(SST1-306B)
+DS	CC121L	External	D3	T14			2:00-4:30(SST1-402)
+DS	SD222	External	C3				5:00-6:15			5:00-6:15
+DS	MA099	External	D1					9:30-10:45(SST2-1101)			9:30-10:45(SST2-1101)
+DS	CC213	External	D1	T56		11:00-12:15(SST1-304B)			11:00-12:15(SST1-304B)
+DS	CC213L	External	D1	T22				11:00-1:30(SST1-602)
+DS	MA210	External	D1					8:00-9:15(SST2-1101)			8:00-9:15(SST2-1101)
+DS	SD210	External	D1								9:30-10:45(SST1-306B)
+DS	CC222	External	D1			8:00-9:15(SST2-1101)			8:00-9:15(SST2-1101)
+DS	CC222L	External	D1	T7							2:00-4:30(SST1-602)
+DS	CC281	External	D1	T59					2:00-3:15(SST2-605)	3:30-4:45(SST2-1005)
+DS	MA150	External	D1							5:00-6:15(SST2-1101)	11:00-12:15(SST2-1101)
+DS	CC251	External	D1	T60						3:30-4:45(SST2-1006)	2:00-3:15(SST1-304B)
+DS	CC251L	External	D1	T25							5:00-7:30(SST2-502)
+DS	CC230	External	D1	T61		9:30-10:45(SST1-304B)			9:30-10:45(SST1-304B)
+DS	CC230L	External	D1	T36		2:00-4:30(SST1-602)
+DS		External
+DS	HU201	External	D1	T53			2:00-3:15(SST2-1006)		12:30-1:45(SST1-306A)
+DS	MG120	External	C5				5:00-6:15			5:00-6:15
+DS	DS291	External	D1	T62		8:00-9:15(SST1-306A)			8:00-9:15(SST1-306A)
+DS	DS291L	External	D1	T25							11:00-1:30(SST2-802)
+DS	CC251	External	D2	T60				12:30-1:45(SST1-306A)			12:30-1:45(SST1-306A)
+DS	CC251L	External	D2	T25			5:00-7:30(SST2-502)
+DS	CC230	External	D2	T61			3:30-4:45(SST2-1001)			9:30-10:45(SST2-1001)
+DS	CC230L	External	D2	T36						2:00-4:30(SST1-606)
+DS		External
+DS	HU201	External	D2	T63					3:30-4:45(SST1-304B)		11:00-12:15(SST1-306A)
+DS	MG120	External	C6					2:00-3:15			2:00-3:15
+DS	DS291	External	D2	T62				8:00-9:15(SST1-306B)		8:00-9:15(SST1-304B)
+DS	DS291L	External	D2	T25					5:00-7:30(SST1-302)
+DS	CC251	External	D3	T60				2:00-3:15(SST1-306A)			11:00-12:15(SST1-304B)
+DS	CC251L	External	D3	T25		11:00-1:30(SST1-602)
+DS	CC230	External	D3	T61			12:30-1:45(SST2-1006)			3:30-4:45(SST1-304B)
+DS	CC230L	External	D3	T36			2:00-4:30(SST1-606)
+DS		External
+DS	HU201	External	D3	T63				12:30-1:45(SST2-1005)			12:30-1:45(SST2-1005)
+DS	MG120	External	C5				5:00-6:15			5:00-6:15
+DS	DS291	External	D3	T62		9:30-10:45(SST1-701)		9:30-10:45(SST1-701)
+DS	DS291L	External	D3	T25							8:00-10:30(SST2-502)
+DS	CC323	External	D1				8:00-9:15(SST1-306A)				8:00-9:15(SST1-701)
+DS	CC323L	External	D1								2:00-4:30(SST1-302)
+DS		External
+DS	SD100	External	D1
+DS	MG224	External	C12			8:00-9:15			8:00-9:15
+DS	DS393	External	D1	T57			9:30-10:45(SST2-1101)		11:00-12:15(SST2-1101)
+DS	DS393L	External	D1					5:00-7:30(SST1-606)
+DS	CC342	External	D1	T59			11:00-12:15(SST2-1101)		12:30-1:45(SST2-1101)
+DS	CC371	External	D1	T42		11:00-12:15(SST1-306A)			2:00-3:15(SST2-1006)
+DS	CC361	External	D1			8:00-9:15(SST2-1001)			8:00-9:15(SST1-701)
+DS		External	D1
+DS	DS392	External	D1					5:00-6:15(SST2-1005)			5:00-6:15(SST2-1005)
+DS	SD101	External	D1
+DS		External
+DS	EN220	External	C20					3:30-4:45			3:30-4:45
+DS	DS395	External	D1	T55		12:30-1:45(SST1-306B)			12:30-1:45(SST1-306B)
+DS	CC361	External	D2					8:00-9:15(SST1-701)			8:00-9:15(SST1-304B)
+DS		External
+DS	DS392	External	D2				5:00-6:15(SST2-1006)			5:00-6:15(SST2-1006)
+DS	SD101	External	D2
+DS		External
+DS	EN220	External						9:30-10:45			9:30-10:45
+DS	DS395	External	D2			5:00-6:15(SST2-1005)			5:00-6:15(SST2-1005)
+DS	CC4181	External	D1
+DS	DS319	External	D1			8:00-9:15(SST1-701)				5:00-6:15(SST1-701)
+DS	PSY110	External	C3			9:30-10:45			9:30-10:45
+DS	CS4134	External	D1	T1			12:30-1:45(SST2-1101)		2:00-3:15(SST2-1101)
+DS	CS3044	External	D1	T43			2:00-3:15(SST2-1005)		12:30-1:45(SST2-1006)
+DS	SD100	External	D3
+DS		External	D1
+DS	SD221	External	C19				5:00-6:15			5:00-6:15
+DS	CS4172	External	D1	T19		3:30-4:45(SST1-306B)		8:00-9:15(SST1-304B)
+DS	CC3121	External	D1								8:00-10:45(SST1-306A)
+DS	SD101	External	D1
+DS		External	D1								8:00-10:30(SST1-302)
+DS		External	D1	T54		9:30-10:45(SST2-606)				8:00-9:15(SST1-302)
+DS		External	D2			8:00-10:30(SST2-802)
+DS		External	D1				5:00-6:15(SST2-1101)		5:00-6:15(SST2-1101)
+DS		External	D1	T64				2:00-4:30(SST1-405)
+DS		External	D1								11:00-1:30(SST1-302)
+DS		External	D1	T24			2:00-4:30(SST1-602)
+DS		External	D1	T65		8:00-10:30(SST1-602)
+DS		External	D2	T65				8:00-10:30(SST1-606)
